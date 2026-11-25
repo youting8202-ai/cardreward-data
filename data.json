@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "version": 8,
-  "updated_at": "2026-11-23T22:17:05+08:00",
+  "version": 9,
+  "updated_at": "2026-11-25T22:23:05+08:00",
   "banks": [
     {
       "id": "cathay",
@@ -125,7 +125,9 @@
       "point_value_twd": 1,
       "user_levels": [],
       "needs_review": true,
-      "review_note": "國內消費0.5%、國外2%（本表不收國外）；官網頁面未逐項列出不回饋的一般消費定義，排除清單待確認。"
+      "review_note": "國內消費0.5%、國外2%（本表不收國外）；官網頁面未逐項列出不回饋的一般消費定義，排除清單待確認。",
+      "color": "#D9D9D9",
+      "color_note": "銀色拉絲金屬紋，取中間色"
     },
     {
       "id": "cathay-cube",
@@ -154,7 +156,8 @@
         "Level 1",
         "Level 2",
         "Level 3"
-      ]
+      ],
+      "color": "#F8F8F8"
     },
     {
       "id": "cathay-shopee",
@@ -183,7 +186,9 @@
       "point_value_twd": 1,
       "user_levels": [],
       "needs_review": true,
-      "review_note": "站外0.5%蝦幣；官網一般消費定義另排除便利超商、全聯、小額支付平台特約商店（如連鎖速食），名單未公開，已先排除超商與全聯；蝦幣1點折合NT$1為依蝦皮折抵規則推定，需向國泰確認。"
+      "review_note": "站外0.5%蝦幣；官網一般消費定義另排除便利超商、全聯、小額支付平台特約商店（如連鎖速食），名單未公開，已先排除超商與全聯；蝦幣1點折合NT$1為依蝦皮折抵規則推定，需向國泰確認。",
+      "color": "#EE4D2D",
+      "color_note": "另有黑色款 #231815"
     },
     {
       "id": "ctbc-linepay",
@@ -204,7 +209,9 @@
       "point_value_twd": 1,
       "user_levels": [],
       "needs_review": true,
-      "review_note": "國內外一般消費1% LINE POINTS（1點折合NT$1為推定）；官網卡片頁沒寫年費金額；一般消費排除項目以官網『不回饋交易項目』為準，未逐項核對；分期交易無回饋。"
+      "review_note": "國內外一般消費1% LINE POINTS（1點折合NT$1為推定）；官網卡片頁沒寫年費金額；一般消費排除項目以官網『不回饋交易項目』為準，未逐項核對；分期交易無回饋。",
+      "color": "#2AA33A",
+      "color_note": "官網共 11 款卡面，暫用綠色款"
     },
     {
       "id": "esun-e-card",
@@ -224,7 +231,9 @@
       "point_value_twd": 1,
       "user_levels": [],
       "needs_review": true,
-      "review_note": "基本回饋0.5%與加碼均需同時申請帳單e化及玉山帳戶自動扣繳；一般消費排除項目未逐項核對；加碼限實體消費並以玉山Wallet、Apple／Google／Garmin／Samsung／Fitbit Pay付款（玉山Wallet、Fitbit Pay無對應付款代碼，未列入）。"
+      "review_note": "基本回饋0.5%與加碼均需同時申請帳單e化及玉山帳戶自動扣繳；一般消費排除項目未逐項核對；加碼限實體消費並以玉山Wallet、Apple／Google／Garmin／Samsung／Fitbit Pay付款（玉山Wallet、Fitbit Pay無對應付款代碼，未列入）。",
+      "color": "#7BD3AC",
+      "color_note": "另有紫色款 #D9B5FF"
     },
     {
       "id": "esun-pi",
@@ -250,7 +259,9 @@
       "point_value_twd": 1,
       "needs_review": true,
       "review_note": "官網卡片頁沒寫年費金額，年費填 null；基本回饋1%須申請帳單e化，未申辦只有0.3%。非一般消費清單含連鎖速食店，故排除麥當勞，其他連鎖速食店未列入本批商店。",
-      "user_levels": []
+      "user_levels": [],
+      "color": "#37AAD8",
+      "color_note": "另有粉紅款"
     },
     {
       "id": "esun-poya",
@@ -271,7 +282,9 @@
       "point_value_twd": 1,
       "user_levels": [],
       "needs_review": true,
-      "review_note": "店外一般消費0.2% e point；寶雅店內消費改累積寶雅會員點數（1元1點，點數折現價值官網未寫），未納入 base_rate。"
+      "review_note": "店外一般消費0.2% e point；寶雅店內消費改累積寶雅會員點數（1元1點，點數折現價值官網未寫），未納入 base_rate。",
+      "color": "#020202",
+      "color_note": "黑到粉紅直式漸層，上半黑、下緣粉紅 #F89BB4，取最大色塊"
     },
     {
       "id": "esun-ubear",
@@ -293,7 +306,9 @@
       "point_value_twd": 1,
       "user_levels": [],
       "needs_review": true,
-      "review_note": "基本回饋1%需帳單e化與自動扣繳兩者皆辦（擇一為0.5%）；指定數位訂閱平台不列入基本回饋；一般消費排除項目未逐項核對。"
+      "review_note": "基本回饋1%需帳單e化與自動扣繳兩者皆辦（擇一為0.5%）；指定數位訂閱平台不列入基本回饋；一般消費排除項目未逐項核對。",
+      "color": "#F8E848",
+      "color_note": "另有黑色款 #281818"
     },
     {
       "id": "esun-unicard",
@@ -322,7 +337,9 @@
       "point_value_twd": 1,
       "user_levels": [],
       "needs_review": true,
-      "review_note": "一般消費1%需同時申請帳單e化與玉山帳戶自動扣繳（僅e化為0.3%）；官網另排除繳稅費、特店分期等，完整清單未逐項列出；百大加碼限實體卡或Apple／Google／Samsung Pay，線上輸入卡號是否適用官網未說明。"
+      "review_note": "一般消費1%需同時申請帳單e化與玉山帳戶自動扣繳（僅e化為0.3%）；官網另排除繳稅費、特店分期等，完整清單未逐項列出；百大加碼限實體卡或Apple／Google／Samsung Pay，線上輸入卡號是否適用官網未說明。",
+      "color": "#FFFFFF",
+      "color_note": "白色款；另有黃色款 #FFEDC0、藍色款 #B4DFEB"
     },
     {
       "id": "feib-happy",
@@ -344,7 +361,9 @@
       "base_rate_exclude_category_ids": [],
       "user_levels": [],
       "needs_review": true,
-      "review_note": "官網頁面未列年費；一般消費回饋為HAPPY GO點數（每100元1點，點數價值官網未載），滿額回饋級距僅出現在圖片，故base_rate填0；5%通路加碼詳見規則"
+      "review_note": "官網頁面未列年費；一般消費回饋為HAPPY GO點數（每100元1點，點數價值官網未載），滿額回饋級距僅出現在圖片，故base_rate填0；5%通路加碼詳見規則",
+      "color": "#B61924",
+      "color_note": "紅橘三角馬賽克圖樣，取紅色主色"
     },
     {
       "id": "firstbank-ileo",
@@ -356,7 +375,7 @@
         "iLEO FUTURE"
       ],
       "annual_fee_note": null,
-      "official_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565697445348",
+      "official_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690685937",
       "status": "active",
       "base_rate": 0,
       "reward_type": "cash",
@@ -365,7 +384,9 @@
       "base_rate_exclude_category_ids": [],
       "user_levels": [],
       "needs_review": true,
-      "review_note": "官網活動頁未列年費與免年費條件；0.5%基本回饋僅明列於綁定行動支付的一般消費，實體刷卡的基本回饋未載明，故base_rate填0並改以規則表達；指定通路（台灣Pay）加碼的通路名單未公開，未收錄"
+      "review_note": "官網活動頁未列年費與免年費條件；0.5%基本回饋僅明列於綁定行動支付的一般消費，實體刷卡的基本回饋未載明，故base_rate填0並改以規則表達；指定通路（台灣Pay）加碼的通路名單未公開，未收錄",
+      "color": "#FDEBCE",
+      "color_note": "另有 iLEO 2.0 未來版淡紫白款 #D7D7EB"
     },
     {
       "id": "hsbc-cashback-signature",
@@ -385,7 +406,9 @@
       "point_value_twd": 1,
       "needs_review": false,
       "review_note": null,
-      "user_levels": []
+      "user_levels": [],
+      "color": "#373636",
+      "color_note": "黑色金屬紋卡面，取最大色塊"
     },
     {
       "id": "hsbc-cashback-titanium",
@@ -406,7 +429,9 @@
       "point_value_twd": 1,
       "user_levels": [],
       "needs_review": true,
-      "review_note": "官網年費未列金額；一般通路1%之排除項目未逐項核對；6%需回饋達檻與帳戶滿額，未納入。"
+      "review_note": "官網年費未列金額；一般通路1%之排除項目未逐項核對；6%需回饋達檻與帳戶滿額，未納入。",
+      "color": "#040000",
+      "color_note": "黑色卡面"
     },
     {
       "id": "hsbc-liveplus",
@@ -427,7 +452,9 @@
       "point_value_twd": 1,
       "user_levels": [],
       "needs_review": true,
-      "review_note": "官網卡片頁沒寫年費金額，年費填null；一般消費0.88%之排除項目依辦法第六點，未逐項核對；現金積點辦法期限至2026/12/31，官網預告2027/1/1至3/31維持不變。"
+      "review_note": "官網卡片頁沒寫年費金額，年費填null；一般消費0.88%之排除項目依辦法第六點，未逐項核對；現金積點辦法期限至2026/12/31，官網預告2027/1/1至3/31維持不變。",
+      "color": "#CE4854",
+      "color_note": "官網僅有斜放形象圖，卡面為上紅下藍漸層，取上半紅色，為估計值"
     },
     {
       "id": "kgi-cashback",
@@ -447,7 +474,8 @@
       "base_rate_exclude_category_ids": [],
       "user_levels": [],
       "needs_review": true,
-      "review_note": "官網「一般消費」定義未列細項；0.7%回饋條款期間為2026/1/1至2026/12/31，之後未公布；刷卡金無使用期限"
+      "review_note": "官網「一般消費」定義未列細項；0.7%回饋條款期間為2026/1/1至2026/12/31，之後未公布；刷卡金無使用期限",
+      "color": "#005AAC"
     },
     {
       "id": "kgi-more-buy",
@@ -468,7 +496,9 @@
       "base_rate_exclude_category_ids": [],
       "user_levels": [],
       "needs_review": true,
-      "review_note": "回饋為現金點（1點=1元）；官網「一般消費」定義未列細項；魔BUY鈦金卡（非悠遊版）免年費條件官網僅寫「享免年費優惠」"
+      "review_note": "回饋為現金點（1點=1元）；官網「一般消費」定義未列細項；魔BUY鈦金卡（非悠遊版）免年費條件官網僅寫「享免年費優惠」",
+      "color": "#35486D",
+      "color_note": "藍灰漸層鈦金屬質感，取中間色"
     },
     {
       "id": "kgi-more-fun",
@@ -498,7 +528,9 @@
       ],
       "user_levels": [],
       "needs_review": true,
-      "review_note": "回饋為現金點（1點=1元，500點可兌換500元刷卡金）；官網「一般消費」定義未列細項，另載明全國加油站、適用影城、指定影音不計入一般消費"
+      "review_note": "回饋為現金點（1點=1元，500點可兌換500元刷卡金）；官網「一般消費」定義未列細項，另載明全國加油站、適用影城、指定影音不計入一般消費",
+      "color": "#1B1B1A",
+      "color_note": "黑色底搭電影膠卷圖樣"
     },
     {
       "id": "mega-eseckill",
@@ -519,7 +551,9 @@
       "base_rate_exclude_category_ids": [],
       "user_levels": [],
       "needs_review": true,
-      "review_note": "官網「一般消費」定義與排除項目僅提供連結、未列細項；各項權益至2026年12月帳單結帳日止，起始日官網未載"
+      "review_note": "官網「一般消費」定義與排除項目僅提供連結、未列細項；各項權益至2026年12月帳單結帳日止，起始日官網未載",
+      "color": "#EAE7E5",
+      "color_note": "米白底搭熊與貓圖案"
     },
     {
       "id": "mega-one",
@@ -539,7 +573,9 @@
       "base_rate_exclude_category_ids": [],
       "user_levels": [],
       "needs_review": true,
-      "review_note": "國內基本0.5%，申辦電子帳單可再加碼0.5%（寫成規則）；官網「一般消費」定義與排除項目僅提供連結、未列細項；網購優惠自由選須每月登錄且每通路限額"
+      "review_note": "國內基本0.5%，申辦電子帳單可再加碼0.5%（寫成規則）；官網「一般消費」定義與排除項目僅提供連結、未列細項；網購優惠自由選須每月登錄且每通路限額",
+      "color": "#282626",
+      "color_note": "黑灰髮絲紋"
     },
     {
       "id": "rakuten-panda-j",
@@ -566,7 +602,9 @@
       ],
       "user_levels": [],
       "needs_review": true,
-      "review_note": "回饋為刷卡金；官網另排除聯合信用卡處理中心小額支付平台特約商店（舉例含連鎖速食、餐飲、手搖飲、停車費），名單未公開，未擅自排除餐飲類商店"
+      "review_note": "回饋為刷卡金；官網另排除聯合信用卡處理中心小額支付平台特約商店（舉例含連鎖速食、餐飲、手搖飲、停車費），名單未公開，未擅自排除餐飲類商店",
+      "color": "#C9EAFC",
+      "color_note": "官網 J 卡為天藍富士山櫻花款（另有銀灰熊貓款 #C5C8C7）"
     },
     {
       "id": "scb-cashback-signature",
@@ -587,7 +625,9 @@
       "base_rate_exclude_category_ids": [],
       "user_levels": [],
       "needs_review": true,
-      "review_note": "官網頁面未列年費金額與免年費條件；1%回饋條款適用期間為2026/7/1至2026/12/31，之後是否延續未公布；排除項目（保險費、學費、代扣繳費用、稅捐等）無對應商店，未列入排除清單"
+      "review_note": "官網頁面未列年費金額與免年費條件；1%回饋條款適用期間為2026/7/1至2026/12/31，之後是否延續未公布；排除項目（保險費、學費、代扣繳費用、稅捐等）無對應商店，未列入排除清單",
+      "color": "#0B3D42",
+      "color_note": "深青綠色"
     },
     {
       "id": "sinopac-daway",
@@ -608,7 +648,9 @@
       "point_value_twd": 1,
       "user_levels": [],
       "needs_review": true,
-      "review_note": "國內一般消費0.5% LINE POINTS（須綁定LINE Pay才發點，1點折合NT$1為推定）；官網卡片頁沒寫年費金額；已分期交易不回饋。"
+      "review_note": "國內一般消費0.5% LINE POINTS（須綁定LINE Pay才發點，1點折合NT$1為推定）；官網卡片頁沒寫年費金額；已分期交易不回饋。",
+      "color": "#E3ECF1",
+      "color_note": "淺銀藍色卡面"
     },
     {
       "id": "taipei-fubon-costco",
@@ -634,7 +676,9 @@
       "base_rate_exclude_category_ids": [],
       "user_levels": [],
       "needs_review": true,
-      "review_note": "回饋為「好多金」，僅能折抵台灣Costco會費或店內消費、不可折現，已暫以1元=1元現金等值計算；另排除小額支付平台特約商店，名單未公開；高鐵回饋依卡別（鈦金/世界）不同，本檔採鈦金卡"
+      "review_note": "回饋為「好多金」，僅能折抵台灣Costco會費或店內消費、不可折現，已暫以1元=1元現金等值計算；另排除小額支付平台特約商店，名單未公開；高鐵回饋依卡別（鈦金/世界）不同，本檔採鈦金卡",
+      "color": "#A5A6A8",
+      "color_note": "銀灰色鈦金屬質感"
     },
     {
       "id": "taipei-fubon-momo",
@@ -659,7 +703,9 @@
       "base_rate_exclude_category_ids": [],
       "needs_review": true,
       "review_note": "另排除小額支付平台特約商店，名單未公開；麥當勞（連鎖速食）是否屬之官網未點名，暫不排除；其餘排除清單已依官網完整列出",
-      "user_levels": []
+      "user_levels": [],
+      "color": "#E6488A",
+      "color_note": "官網卡面為粉紅漸層，取中間色"
     },
     {
       "id": "taipei-fubon-open-possible",
@@ -687,7 +733,9 @@
       "base_rate_exclude_category_ids": [],
       "user_levels": [],
       "needs_review": true,
-      "review_note": "官網一般消費最高1%（本行帳戶自動扣繳1%，未設定0.5%），base_rate 取保守的0.5%；年費表標示卡級為鈦金/御璽/晶緻卡，是否即為本卡未明；另排除小額支付平台特約商店，名單未公開；排除清單已依官網列出（另含TikTok、Apple、Google產品，無對應商店）"
+      "review_note": "官網一般消費最高1%（本行帳戶自動扣繳1%，未設定0.5%），base_rate 取保守的0.5%；年費表標示卡級為鈦金/御璽/晶緻卡，是否即為本卡未明；另排除小額支付平台特約商店，名單未公開；排除清單已依官網列出（另含TikTok、Apple、Google產品，無對應商店）",
+      "color": "#070906",
+      "color_note": "黑底搭彩色多邊形圖樣，取黑色底色"
     },
     {
       "id": "taishin-richart",
@@ -709,7 +757,9 @@
       "point_value_twd": 1,
       "user_levels": [],
       "needs_review": true,
-      "review_note": "台新Point（信用卡）官網寫只能兌換商品、不得折現，point_value_twd=1為估算；7+1方案同一時間擇一，加碼消費以永久額度加30萬為限。"
+      "review_note": "台新Point（信用卡）官網寫只能兌換商品、不得折現，point_value_twd=1為估算；7+1方案同一時間擇一，加碼消費以永久額度加30萬為限。",
+      "color": "#D6D8DA",
+      "color_note": "銀色金屬漸層，取中間色"
     },
     {
       "id": "tcb-liyi-high",
@@ -749,7 +799,9 @@
       "point_value_twd": 1,
       "user_levels": [],
       "needs_review": true,
-      "review_note": "官網卡片頁沒寫年費，年費填null；國內基本回饋1% LINE POINTS（1點折合NT$1為推定）；一般消費排除項目未逐項核對。"
+      "review_note": "官網卡片頁沒寫年費，年費填null；國內基本回饋1% LINE POINTS（1點折合NT$1為推定）；一般消費排除項目未逐項核對。",
+      "color": "#A6A8A9",
+      "color_note": "2020 極簡版（預設款）銀色拉絲金屬紋，取中間色；另有吉伊卡哇、LABUBU、經典版等款"
     },
     {
       "id": "union-m",
@@ -770,7 +822,9 @@
       "point_value_twd": 1,
       "user_levels": [],
       "needs_review": true,
-      "review_note": "官網卡片頁沒寫年費，年費填null；國內1%需申辦電子化帳單（未申辦為0.5%），國內保險及指定交通／旅遊不列入；活動期間至2026/12/31；指定交通旅遊6%官網頁未列店名，未納入規則。"
+      "review_note": "官網卡片頁沒寫年費，年費填null；國內1%需申辦電子化帳單（未申辦為0.5%），國內保險及指定交通／旅遊不列入；活動期間至2026/12/31；指定交通旅遊6%官網頁未列店名，未納入規則。",
+      "color": "#E4E8EF",
+      "color_note": "透明城市卡（預設款），彩虹珍珠漸層，取最大色塊；平均色 #B9B6C2"
     },
     {
       "id": "yuanta-diamond",
@@ -790,7 +844,9 @@
       "base_rate_exclude_category_ids": [],
       "user_levels": [],
       "needs_review": true,
-      "review_note": "回饋為鑽金紅利（1點=現金1元）；官網頁面未列排除項目細項（僅附注意事項連結）；1.2%條款期間為2026/1/1至2026/12/31"
+      "review_note": "回饋為鑽金紅利（1點=現金1元）；官網頁面未列排除項目細項（僅附注意事項連結）；1.2%條款期間為2026/1/1至2026/12/31",
+      "color": "#221714",
+      "color_note": "官網預設為深棕黑款（另有灰藍花卉款 #52524C）"
     }
   ],
   "categories": [
@@ -874,7 +930,8 @@
       "channels": [
         "offline"
       ],
-      "featured_rank": 3
+      "featured_rank": 3,
+      "color": "#00734D"
     },
     {
       "id": "85c",
@@ -1113,7 +1170,8 @@
         "offline",
         "online"
       ],
-      "featured_rank": 7
+      "featured_rank": 7,
+      "color": "#E61837"
     },
     {
       "id": "coupang",
@@ -1319,7 +1377,8 @@
       "channels": [
         "offline"
       ],
-      "featured_rank": 1
+      "featured_rank": 1,
+      "color": "#008CD6"
     },
     {
       "id": "fe21",
@@ -1350,7 +1409,8 @@
       "channels": [
         "online"
       ],
-      "featured_rank": 12
+      "featured_rank": 12,
+      "color": "#D70F64"
     },
     {
       "id": "fpg-oil",
@@ -1621,7 +1681,8 @@
         "offline",
         "online"
       ],
-      "featured_rank": 10
+      "featured_rank": 10,
+      "color": "#FFC72C"
     },
     {
       "id": "miramar-cinema",
@@ -1683,7 +1744,8 @@
       "channels": [
         "online"
       ],
-      "featured_rank": 2
+      "featured_rank": 2,
+      "color": "#F200CA"
     },
     {
       "id": "mos-burger",
@@ -1906,7 +1968,8 @@
       "channels": [
         "offline"
       ],
-      "featured_rank": 5
+      "featured_rank": 5,
+      "color": "#142280"
     },
     {
       "id": "rakuten-ichiba",
@@ -1953,7 +2016,8 @@
       "channels": [
         "online"
       ],
-      "featured_rank": 4
+      "featured_rank": 4,
+      "color": "#EE4D2D"
     },
     {
       "id": "showtime",
@@ -2002,7 +2066,8 @@
         "offline",
         "online"
       ],
-      "featured_rank": 11
+      "featured_rank": 11,
+      "color": "#E50012"
     },
     {
       "id": "sogo",
@@ -2051,7 +2116,8 @@
         "offline",
         "online"
       ],
-      "featured_rank": 8
+      "featured_rank": 8,
+      "color": "#00704A"
     },
     {
       "id": "subway",
@@ -2277,7 +2343,8 @@
       "channels": [
         "online"
       ],
-      "featured_rank": 6
+      "featured_rank": 6,
+      "color": "#06C167"
     },
     {
       "id": "uniqlo",
@@ -2344,7 +2411,8 @@
         "offline",
         "online"
       ],
-      "featured_rank": 9
+      "featured_rank": 9,
+      "color": "#019BA8"
     },
     {
       "id": "wellcome",

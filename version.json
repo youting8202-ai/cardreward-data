@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "version": 8,
-  "updated_at": "2026-11-23T22:17:05+08:00",
-  "data_url": "https://youting8202-ai.github.io/cardreward-data/data.json?v=8",
-  "data_sha256": "79c8ae6b25b91632b11d134a6c7bd6626376aaebbe2bbf16fb7fd7a571e1e5e8",
+  "version": 9,
+  "updated_at": "2026-11-25T22:23:05+08:00",
+  "data_url": "https://youting8202-ai.github.io/cardreward-data/data.json?v=9",
+  "data_sha256": "5dfebf4413bdb4f9806b8eff7c5f2bede1b3241d221eb76230303de4f3d502f4",
   "min_app_version": "1.0.0"
 }
