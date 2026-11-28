@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "version": 11,
-  "updated_at": "2026-11-28T11:39:25+08:00",
+  "version": 12,
+  "updated_at": "2026-11-28T13:35:11+08:00",
   "banks": [
     {
       "id": "cathay",
@@ -1435,7 +1435,7 @@
       "base_rate_exclude_category_ids": [],
       "user_levels": [],
       "needs_review": true,
-      "review_note": "1.2%為菁英會員國內一般消費鑽金紅利，條款期間為115/1/1至115/12/31，之後未公布；1點=1元；鑽石、翡翠、鈦金會籍另有旅遊餐飲加碼，須邀請制或符合會籍，未收錄",
+      "review_note": "1.2%為國內一般消費鑽金紅利（菁英會員），條款期間為115/1/1至115/12/31，之後未公布；1點=1元。官網「最高2.2%」是海外消費（不收海外專屬）；「最高12.2%」為鑽石會員旅遊餐飲指定通路加碼（翡翠7.2%、鈦金5.2%），須邀請制會籍，每戶每年上限3萬／8千／3千元，且餐飲排除百貨、速食等，故不收錄",
       "color": "#241A17",
       "color_note": "深棕黑底搭金色牛圖樣"
     }
@@ -1532,7 +1532,8 @@
       "aliases": [
         "7-11",
         "小七",
-        "統一超商"
+        "統一超商",
+        "seven"
       ],
       "category_ids": [
         "convenience-store"
@@ -1782,7 +1783,8 @@
       "name": "台灣Bolt",
       "aliases": [
         "Bolt",
-        "Bolt叫車"
+        "Bolt叫車",
+        "臺灣Bolt"
       ],
       "category_ids": [
         "transport"
@@ -2047,7 +2049,9 @@
       "aliases": [
         "中油",
         "CPC",
-        "台灣中油直營站"
+        "台灣中油直營站",
+        "臺灣中油",
+        "臺灣中油直營站"
       ],
       "category_ids": [
         "gas-station"
@@ -2207,7 +2211,8 @@
       "aliases": [
         "統一時代",
         "DREAM PLAZA",
-        "統一時代台北店"
+        "統一時代台北店",
+        "統一時代臺北店"
       ],
       "category_ids": [
         "department-store"
@@ -2987,7 +2992,8 @@
       "aliases": [
         "廣三",
         "廣三SOGO百貨",
-        "台中廣三SOGO"
+        "台中廣三SOGO",
+        "臺中廣三SOGO"
       ],
       "category_ids": [
         "department-store"
@@ -3112,7 +3118,8 @@
       "name": "路易莎咖啡",
       "aliases": [
         "Louisa",
-        "路易莎"
+        "路易莎",
+        "Louisa Coffee"
       ],
       "category_ids": [
         "cafe"
@@ -3207,7 +3214,10 @@
       "id": "mcdonalds",
       "name": "麥當勞",
       "aliases": [
-        "麥當當"
+        "麥當當",
+        "McDonald's",
+        "臺灣麥當勞",
+        "台灣麥當勞"
       ],
       "category_ids": [
         "restaurant"
@@ -3331,7 +3341,8 @@
       "aliases": [
         "momo",
         "富邦momo",
-        "momo購物"
+        "momo購物",
+        "momoshop"
       ],
       "category_ids": [
         "e-commerce"
@@ -3397,7 +3408,8 @@
       "name": "MyVideo",
       "aliases": [
         "台灣大MyVideo",
-        "MyVideo影音"
+        "MyVideo影音",
+        "臺灣大MyVideo"
       ],
       "category_ids": [
         "streaming"
@@ -3413,7 +3425,8 @@
       "aliases": [
         "南紡",
         "台南南紡",
-        "南紡購物"
+        "南紡購物",
+        "臺南南紡"
       ],
       "category_ids": [
         "department-store"
@@ -3634,7 +3647,8 @@
       "aliases": [
         "PChome",
         "24h購物",
-        "網路家庭"
+        "網路家庭",
+        "PChome購物"
       ],
       "category_ids": [
         "e-commerce"
@@ -3885,7 +3899,8 @@
       "name": "蝦皮購物",
       "aliases": [
         "Shopee",
-        "蝦皮"
+        "蝦皮",
+        "蝦皮購物網"
       ],
       "category_ids": [
         "e-commerce"
@@ -4032,7 +4047,8 @@
       "name": "星巴克",
       "aliases": [
         "Starbucks",
-        "統一星巴克"
+        "統一星巴克",
+        "星巴克咖啡"
       ],
       "category_ids": [
         "cafe"
@@ -4159,7 +4175,11 @@
       "aliases": [
         "台茂",
         "台茂南崁",
-        "台茂購物"
+        "台茂購物",
+        "臺茂購物中心",
+        "臺茂",
+        "臺茂南崁",
+        "臺茂購物"
       ],
       "category_ids": [
         "department-store"
@@ -4175,7 +4195,9 @@
       "aliases": [
         "台北101",
         "101購物中心",
-        "Taipei 101"
+        "Taipei 101",
+        "臺北101購物中心",
+        "臺北101"
       ],
       "category_ids": [
         "department-store"
@@ -4192,7 +4214,8 @@
         "捷運",
         "北捷",
         "Taipei Metro",
-        "MRT"
+        "MRT",
+        "臺北捷運"
       ],
       "category_ids": [
         "transport"
@@ -4207,7 +4230,8 @@
       "name": "台灣大車隊",
       "aliases": [
         "55688",
-        "大車隊"
+        "大車隊",
+        "臺灣大車隊"
       ],
       "category_ids": [
         "transport"
@@ -4257,7 +4281,10 @@
       "name": "台亞加油站",
       "aliases": [
         "台亞",
-        "台亞石油"
+        "台亞石油",
+        "臺亞加油站",
+        "臺亞",
+        "臺亞石油"
       ],
       "category_ids": [
         "gas-station"
@@ -4352,7 +4379,8 @@
       "aliases": [
         "高鐵",
         "THSR",
-        "Taiwan High Speed Rail"
+        "Taiwan High Speed Rail",
+        "臺灣高鐵"
       ],
       "category_ids": [
         "transport"
@@ -4433,7 +4461,10 @@
         "台鐵便當",
         "臺鐵",
         "TRA",
-        "台鐵購票"
+        "台鐵購票",
+        "臺灣鐵路",
+        "臺鐵便當",
+        "臺鐵購票"
       ],
       "category_ids": [
         "transport"
@@ -4672,7 +4703,8 @@
         "小米",
         "Xiaomi",
         "小米官方商城",
-        "小米之家"
+        "小米之家",
+        "小米臺灣"
       ],
       "category_ids": [
         "home-electronics"
@@ -4798,7 +4830,8 @@
       "aliases": [
         "中友",
         "台中中友",
-        "中友百貨公司"
+        "中友百貨公司",
+        "臺中中友"
       ],
       "category_ids": [
         "department-store"
@@ -4815,8 +4848,7 @@
       "card_id": "cathay-cube",
       "scope": {
         "store_ids": [
-          "7-eleven",
-          "familymart"
+          "7-eleven"
         ],
         "category_ids": [],
         "exclude_store_ids": [],
@@ -4830,17 +4862,16 @@
         "google_pay",
         "samsung_pay",
         "garmin_pay",
-        "open_wallet",
-        "my_famipay"
+        "open_wallet"
       ],
       "requires_registration": false,
       "registration_url": null,
       "requires_plan": "集精選",
       "valid_from": "2026-01-01",
       "valid_to": "2026-12-31",
-      "conditions": "限實體門市；排除菸品、代收代售、禮券；OPEN錢包、My FamiPay 亦適用",
+      "conditions": "7-ELEVEN實體門市；實體卡或手機支付，含OPEN錢包；排除菸品、代收代售、禮券購買消費",
       "source_url": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list/",
-      "last_verified": "2026-11-19",
+      "last_verified": "2026-11-28",
       "needs_review": false,
       "review_note": null,
       "caps": [],
@@ -4939,8 +4970,7 @@
       "card_id": "cathay-cube",
       "scope": {
         "store_ids": [
-          "7-eleven",
-          "familymart"
+          "7-eleven"
         ],
         "category_ids": [],
         "exclude_store_ids": [],
@@ -4953,16 +4983,17 @@
         "apple_pay",
         "google_pay",
         "samsung_pay",
-        "garmin_pay"
+        "garmin_pay",
+        "open_wallet"
       ],
       "requires_registration": false,
       "registration_url": null,
       "requires_plan": "台塑家",
       "valid_from": "2026-06-01",
       "valid_to": "2026-12-31",
-      "conditions": "限實體門市；需實體卡或Apple/Google/Samsung Pay",
+      "conditions": "台塑家：7-ELEVEN實體門市；實體卡或手機支付，含OPEN錢包；排除菸品、代收代售、禮券購買消費",
       "source_url": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list/",
-      "last_verified": "2026-11-19",
+      "last_verified": "2026-11-28",
       "needs_review": false,
       "review_note": null,
       "caps": [],
@@ -5256,11 +5287,11 @@
       "requires_plan": "固定回饋",
       "valid_from": "2026-08-03",
       "valid_to": "2026-12-31",
-      "conditions": "固定回饋方案：一般消費1.2%；切換後至12/31不可再換方案；超商、全聯不適用",
+      "conditions": "固定回饋：一般消費(不含保費)1.2%；切換後至12/31不可再換方案（官網另有一次切換權，詳官網）；超商、全聯不適用",
       "source_url": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube/",
-      "last_verified": "2026-11-19",
+      "last_verified": "2026-11-28",
       "needs_review": true,
-      "review_note": "官網寫「一般消費(不含保費)1.2%」，未逐店列舉；排除超商、全聯是依一般消費排除清單推論；麥當勞可能屬小額支付平台（連鎖速食店）而被排除，依 qa 建議先排除，需向國泰確認。 2026-11-27 查：官網尚未公布 2027 年權益。",
+      "review_note": "官網寫「一般消費(不含保費)1.2%」，未逐店列舉；排除超商、全聯是依一般消費排除清單推論；麥當勞可能屬小額支付平台（連鎖速食店）而被排除，依 qa 建議先排除，需向國泰確認。 2026-11-27 查：官網尚未公布 2027 年權益。 官網固定回饋規則：切換後自變更日至2026/12/31不得再換其他權益，但同時載明期間內享有一次「固定回饋↔其他權益」切換權利；2027/1/1起自動轉為「樂饗購」。",
       "caps": [],
       "rate_tiers": [],
       "rank_eligible": true,
@@ -5510,6 +5541,128 @@
       "review_note": "車麻吉限透過車麻吉App綁卡付款、uTagGo不含月租停車、萬家福(樂家康)不含線上購物與美食街、LOPIA不含新光三越及遠東Garden City店；充電站含指定商戶經綠界／藍新支付平台之交易。",
       "quota_limited": false,
       "spend_threshold": null
+    },
+    {
+      "id": "cathay-cube-016",
+      "card_id": "cathay-cube",
+      "scope": {
+        "store_ids": [
+          "familymart"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "all_stores": false,
+        "exclude_category_ids": []
+      },
+      "rate": 2,
+      "payment_methods": [
+        "physical",
+        "apple_pay",
+        "google_pay",
+        "samsung_pay",
+        "garmin_pay",
+        "my_famipay"
+      ],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": "集精選",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "conditions": "全家實體門市；實體卡或手機支付，含My FamiPay；排除菸品、代收代售、禮券購買消費",
+      "source_url": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list/",
+      "last_verified": "2026-11-28",
+      "needs_review": false,
+      "review_note": null,
+      "caps": [],
+      "rate_tiers": [],
+      "rank_eligible": true,
+      "channels": [
+        "offline"
+      ],
+      "quota_limited": false,
+      "spend_threshold": null,
+      "tier_basis": null
+    },
+    {
+      "id": "cathay-cube-017",
+      "card_id": "cathay-cube",
+      "scope": {
+        "store_ids": [
+          "familymart"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "all_stores": false,
+        "exclude_category_ids": []
+      },
+      "rate": 2,
+      "payment_methods": [
+        "physical",
+        "apple_pay",
+        "google_pay",
+        "samsung_pay",
+        "garmin_pay",
+        "my_famipay"
+      ],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": "台塑家",
+      "valid_from": "2026-06-01",
+      "valid_to": "2026-12-31",
+      "conditions": "台塑家：全家實體門市；實體卡或手機支付，含My FamiPay；排除菸品、代收代售、禮券購買消費",
+      "source_url": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list/",
+      "last_verified": "2026-11-28",
+      "needs_review": false,
+      "review_note": null,
+      "caps": [],
+      "rate_tiers": [],
+      "rank_eligible": true,
+      "channels": [
+        "offline"
+      ],
+      "quota_limited": false,
+      "spend_threshold": null,
+      "tier_basis": null
+    },
+    {
+      "id": "cathay-cube-018",
+      "card_id": "cathay-cube",
+      "scope": {
+        "store_ids": [
+          "hilife"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "all_stores": false,
+        "exclude_category_ids": []
+      },
+      "rate": 2,
+      "payment_methods": [
+        "physical",
+        "apple_pay",
+        "google_pay",
+        "samsung_pay",
+        "garmin_pay"
+      ],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": "台塑家",
+      "valid_from": "2026-06-01",
+      "valid_to": "2026-12-31",
+      "conditions": "台塑家：萊爾富實體門市；實體卡或手機支付；排除菸品、代收代售、禮券購買消費（HiPay另計）",
+      "source_url": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list/",
+      "last_verified": "2026-11-28",
+      "needs_review": false,
+      "review_note": null,
+      "caps": [],
+      "rate_tiers": [],
+      "rank_eligible": true,
+      "channels": [
+        "offline"
+      ],
+      "quota_limited": false,
+      "spend_threshold": null,
+      "tier_basis": null
     },
     {
       "id": "cathay-shopee-001",
@@ -7249,11 +7402,11 @@
       "requires_plan": null,
       "valid_from": "2026-01-01",
       "valid_to": "2026-12-31",
-      "conditions": "行動支付加碼3.3%；每月登錄；當月累積滿3,000元；每月上限300點",
+      "conditions": "行動支付國內消費加碼3.3%；每月登錄；當月累積滿3,000；月上限300點",
       "source_url": "https://www.kgibank.com.tw/zh-tw/personal/credit-card/list/more-buy-credit-card",
       "last_verified": "2026-11-27",
-      "needs_review": false,
-      "review_note": null,
+      "needs_review": true,
+      "review_note": "官網適用行動支付另含橘子支付、歐付寶，無對應代碼未列；Google Pay限代碼化交易（帳單顯示GOP開頭），3D驗證/OTP或手動輸入卡號不算；以實際入帳金額計算；加碼次次月底前回饋",
       "rate_tiers": [],
       "tier_basis": null,
       "rank_eligible": true,
