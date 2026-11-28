@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "version": 10,
-  "updated_at": "2026-11-27T11:11:25+08:00",
+  "version": 11,
+  "updated_at": "2026-11-28T11:39:25+08:00",
   "banks": [
     {
       "id": "cathay",
@@ -214,6 +214,75 @@
       "color_note": "官網共 11 款卡面，暫用綠色款"
     },
     {
+      "id": "ctbc-sogo",
+      "bank_id": "ctbc",
+      "name": "中國信託遠東SOGO聯名卡",
+      "aliases": [
+        "遠東SOGO聯名卡",
+        "中信SOGO卡",
+        "SOGO聯名卡"
+      ],
+      "annual_fee_note": null,
+      "official_url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_CS.html",
+      "status": "active",
+      "base_rate": 0.5,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "reward_type": "points",
+      "point_value_twd": 1,
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "官網活動頁只寫2026/12/31前申辦首年免年費，未列年費金額，年費填null；回饋為SOGO金（1點=NT$1為推定，官網未明載折抵價）；不回饋交易項目未逐項核對。",
+      "color": "#160E72",
+      "color_note": "無限卡藍色款；御璽卡為紅色款 #D1171E"
+    },
+    {
+      "id": "ctbc-uniopen",
+      "bank_id": "ctbc",
+      "name": "中國信託uniopen聯名卡",
+      "aliases": [
+        "uniopen聯名卡",
+        "中信uniopen卡",
+        "統一超商聯名卡"
+      ],
+      "annual_fee_note": "鈦金卡正卡NT$1,800、附卡NT$900（2026/12/31前申辦首年免年費，申請電子或行動帳單或設定中信帳戶自扣次年免）；世界卡正卡、附卡各NT$5,000（首年免年費，年新增消費滿36萬免次年）",
+      "official_url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_uniopen.html",
+      "status": "active",
+      "base_rate": 1,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "reward_type": "points",
+      "point_value_twd": 1,
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "回饋為OPENPOINT（官網寫1點可折抵1元）；須於核卡後連結uniopen會員才發點；不回饋交易項目另見官網公告，未逐項核對。",
+      "color": "#231916",
+      "color_note": "世界卡深色款；鈦金卡為銀白款 #F5F5F5"
+    },
+    {
+      "id": "dbs-eco",
+      "bank_id": "dbs",
+      "name": "星展eco永續卡",
+      "aliases": [
+        "星展eco卡",
+        "DBS eco",
+        "eco永續卡"
+      ],
+      "annual_fee_note": "正卡3,000元、附卡免年費；首年免年費，次年起年度交易12次或消費3萬元或全年用電子帳單可免",
+      "official_url": "https://www.dbs.com.tw/personal-zh/cards/dbs_eco/index.html",
+      "status": "active",
+      "base_rate": 1,
+      "reward_type": "points",
+      "point_value_twd": 1,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "國內外一般消費1%現金積點，條款期間為2026/1/1至2026/12/31，之後未公布；現金積點1點=1元；官網一般消費定義有多項排除",
+      "color": "#17572A",
+      "color_note": "綠色漸層，取中間色"
+    },
+    {
       "id": "esun-e-card",
       "bank_id": "esun",
       "name": "玉山數位e卡",
@@ -234,6 +303,81 @@
       "review_note": "基本回饋0.5%與加碼均需同時申請帳單e化及玉山帳戶自動扣繳；一般消費排除項目未逐項核對；加碼限實體消費並以玉山Wallet、Apple／Google／Garmin／Samsung／Fitbit Pay付款（玉山Wallet、Fitbit Pay無對應付款代碼，未列入）。",
       "color": "#7BD3AC",
       "color_note": "另有紫色款 #D9B5FF"
+    },
+    {
+      "id": "esun-icash",
+      "bank_id": "esun",
+      "name": "玉山icash聯名卡",
+      "aliases": [
+        "玉山icash卡",
+        "icash聯名卡",
+        "玉山愛金卡聯名卡"
+      ],
+      "annual_fee_note": "正卡NT$3,000、附卡免年費；首年免年費，次年起前一年度使用帳單e化、玉山帳戶自動扣繳卡費或任消費一筆免年費",
+      "official_url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/icash-card",
+      "status": "active",
+      "base_rate": 0.2,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "reward_type": "points",
+      "point_value_twd": 1,
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "回饋為OPENPOINT（1點=NT$1為推定，官網未載折抵價）；基本0.2%不含綁icash Pay的消費；一般消費排除項目未逐項核對。",
+      "color": "#010101",
+      "color_note": "VISA御璽款黑色；另有JCB晶緻款藍色 #1493D2"
+    },
+    {
+      "id": "esun-nissan",
+      "bank_id": "esun",
+      "name": "玉山NISSAN悠遊聯名卡",
+      "aliases": [
+        "NISSAN聯名卡",
+        "玉山NISSAN卡",
+        "NISSAN悠遊聯名卡"
+      ],
+      "annual_fee_note": null,
+      "official_url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/co-branded-card/nissan-card",
+      "status": "active",
+      "base_rate": 0.2,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "reward_type": "points",
+      "point_value_twd": 1,
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "官網卡片頁沒寫年費，年費填null；基本0.2%玉山e point（1點=1元）；一般消費排除項目未逐項核對；另有綁中油Pay／台塑APP／全國APP加碼3%（需登錄）未納入。",
+      "color": "#070405",
+      "color_note": "黑色卡面"
+    },
+    {
+      "id": "esun-only",
+      "bank_id": "esun",
+      "name": "玉山Only卡",
+      "aliases": [
+        "Only卡",
+        "玉山Only",
+        "紅利倍多芬卡"
+      ],
+      "annual_fee_note": "首年免年費；正卡NT$3,000、附卡免年費；使用帳單e化＋玉山帳戶自扣，或年度消費滿15萬／12次免次年年費",
+      "official_url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/only-card",
+      "status": "discontinued",
+      "base_rate": 0.4,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "reward_type": "points",
+      "point_value_twd": 1,
+      "user_levels": [
+        "Level 1",
+        "Level 2",
+        "Level 3",
+        "Level 4",
+        "Level 5"
+      ],
+      "needs_review": true,
+      "review_note": "官網寫2026/1/1起停止申辦、2026/9/1起終止發行（持卡人權益至2026/12/31）；一般消費排除項目未逐項核對；Level依年度累積消費晉升。",
+      "color": "#162747",
+      "color_note": "深藍色卡面"
     },
     {
       "id": "esun-pi",
@@ -366,6 +510,27 @@
       "color_note": "紅橘三角馬賽克圖樣，取紅色主色"
     },
     {
+      "id": "feib-ya-plus",
+      "bank_id": "feib",
+      "name": "遠東樂家+卡",
+      "aliases": [
+        "遠東樂家卡",
+        "樂家+卡",
+        "樂家plus"
+      ],
+      "annual_fee_note": null,
+      "official_url": "https://www.feib.com.tw/YACard",
+      "status": "active",
+      "base_rate": 0.5,
+      "reward_type": "cash",
+      "point_value_twd": 1,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "官網未載明年費；0.5%為遠東集團指定商店以外之一般消費，官網一般消費定義有多項排除；其餘通路回饋期間未列"
+    },
+    {
       "id": "firstbank-ileo",
       "bank_id": "firstbank",
       "name": "第一銀行iLEO信用卡",
@@ -387,6 +552,26 @@
       "review_note": "官網活動頁未列年費與免年費條件；0.5%基本回饋僅明列於綁定行動支付的一般消費，實體刷卡的基本回饋未載明，故base_rate填0並改以規則表達；指定通路（台灣Pay）加碼的通路名單未公開，未收錄",
       "color": "#FDEBCE",
       "color_note": "另有 iLEO 2.0 未來版淡紫白款 #D7D7EB"
+    },
+    {
+      "id": "firstbank-ipass",
+      "bank_id": "firstbank",
+      "name": "第一銀行一卡通聯名卡",
+      "aliases": [
+        "一銀一卡通聯名卡",
+        "一卡通聯名卡"
+      ],
+      "annual_fee_note": null,
+      "official_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690688542",
+      "status": "active",
+      "base_rate": 1,
+      "reward_type": "cash",
+      "point_value_twd": 1,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "官網年費表標示為御璽卡，未明確列本卡年費；1%刷卡金期間為2026.1.1至2026.12.31，之後未公布"
     },
     {
       "id": "hsbc-cashback-signature",
@@ -476,6 +661,27 @@
       "needs_review": true,
       "review_note": "官網「一般消費」定義未列細項；0.7%回饋條款期間為2026/1/1至2026/12/31，之後未公布；刷卡金無使用期限",
       "color": "#005AAC"
+    },
+    {
+      "id": "kgi-life-signature",
+      "bank_id": "kgi",
+      "name": "凱基人壽御璽卡",
+      "aliases": [
+        "凱基人壽卡",
+        "凱基人壽聯名卡"
+      ],
+      "annual_fee_note": "正卡3,000元、附卡1,500元；第一年免年費，次年起年度消費6次、或不限金額扣繳凱基人壽保費一次、或申辦電子帳單可免",
+      "official_url": "https://www.kgibank.com.tw/zh-tw/personal/credit-card/list/kgi-life-insurance-visa-signature-card",
+      "status": "active",
+      "base_rate": 1,
+      "reward_type": "cash",
+      "point_value_twd": 1,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "國內一般消費1%刷卡金，條款期間為115/1/1~115/12/31，之後未公布；官網一般消費定義另載於公告；2027年3月起帳單回饋由刷卡金改為現金點",
+      "color": "#0D4688"
     },
     {
       "id": "kgi-more-buy",
@@ -630,6 +836,32 @@
       "color_note": "深青綠色"
     },
     {
+      "id": "sinopac-cashback-jcb",
+      "bank_id": "sinopac",
+      "name": "永豐現金回饋JCB卡",
+      "aliases": [
+        "現金回饋JCB卡",
+        "永豐JCB卡"
+      ],
+      "annual_fee_note": "正卡NT$3,000、附卡NT$1,500（附卡6張內免年費）；首年免年費，申請電子或行動帳單免年費，第2年起收費年度前12個月消費滿15萬元或12次免次年年費",
+      "official_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/cashcardJCB.html",
+      "status": "active",
+      "base_rate": 1,
+      "base_rate_exclude_store_ids": [
+        "pxmart"
+      ],
+      "base_rate_exclude_category_ids": [
+        "convenience-store"
+      ],
+      "reward_type": "cash",
+      "point_value_twd": 1,
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "官網「一般消費」定義以公告為準，名單未公開；全聯、大全聯、超商已列入排除；限JCB卡，店家須受理JCB。",
+      "color": "#181A36",
+      "color_note": "深藍紫漸層，取最大色塊"
+    },
+    {
       "id": "sinopac-daway",
       "bank_id": "sinopac",
       "name": "DAWAY卡",
@@ -651,6 +883,60 @@
       "review_note": "國內一般消費0.5% LINE POINTS（須綁定LINE Pay才發點，1點折合NT$1為推定）；官網卡片頁沒寫年費金額；已分期交易不回饋。",
       "color": "#E3ECF1",
       "color_note": "淺銀藍色卡面"
+    },
+    {
+      "id": "sinopac-dawho",
+      "bank_id": "sinopac",
+      "name": "DAWHO現金回饋信用卡",
+      "aliases": [
+        "DAWHO卡",
+        "大戶卡",
+        "DAWHO現金回饋卡"
+      ],
+      "annual_fee_note": "首年免年費，申請電子帳單免年費（官網卡片頁未列年費金額）",
+      "official_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/DAWHO.html",
+      "status": "active",
+      "base_rate": 1,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "reward_type": "cash",
+      "point_value_twd": 1,
+      "user_levels": [
+        "大大",
+        "大戶",
+        "大戶Plus"
+      ],
+      "needs_review": true,
+      "review_note": "官網卡片頁未列年費金額；「一般消費」定義以公告為準；回饋存入DAWHO數位帳戶。",
+      "color": "#231815",
+      "color_note": "深褐黑色卡面"
+    },
+    {
+      "id": "sinopac-green",
+      "bank_id": "sinopac",
+      "name": "永豐現金回饋Green卡",
+      "aliases": [
+        "Green卡",
+        "現金回饋Green卡",
+        "永豐Green卡"
+      ],
+      "annual_fee_note": "正卡NT$3,000、附卡NT$1,500（附卡6張內免年費）；首年免年費，申請電子或行動帳單免年費，第2年起收費年度前12個月消費滿15萬元或12次免次年年費",
+      "official_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/cashcard.html",
+      "status": "active",
+      "base_rate": 1,
+      "base_rate_exclude_store_ids": [
+        "pxmart"
+      ],
+      "base_rate_exclude_category_ids": [
+        "convenience-store"
+      ],
+      "reward_type": "cash",
+      "point_value_twd": 1,
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "官網「一般消費」定義以公告為準，另排除小額支付平台特約商店（如停車場、連鎖速食店、手搖飲），名單未公開；全聯、大全聯、連鎖便利商店已列入排除。",
+      "color": "#619C66",
+      "color_note": "miffy新卡面（官網主視覺），取最大色塊"
     },
     {
       "id": "taipei-fubon-costco",
@@ -738,6 +1024,82 @@
       "color_note": "黑底搭彩色多邊形圖樣，取黑色底色"
     },
     {
+      "id": "taishin-friday",
+      "bank_id": "taishin",
+      "name": "遠傳friDay聯名卡",
+      "aliases": [
+        "台新遠傳friDay卡",
+        "遠傳聯名卡",
+        "friDay聯名卡"
+      ],
+      "annual_fee_note": "正卡NT$3,000、附卡NT$1,500；持卡年度累積消費滿6萬或6次可折抵次年年費；2026年任刷一筆或綁定台新LINE官方帳號個人化服務免年費",
+      "official_url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg019/card001/",
+      "status": "active",
+      "base_rate": 0.5,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "reward_type": "points",
+      "point_value_twd": 1,
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "回饋為遠傳幣（1幣=NT$1，入帳後一年內有效）；須以台新留存手機門號登錄遠傳心生活APP會員才發幣；不回饋項目詳見專屬網頁，未逐項核對。",
+      "color": "#C02A1F",
+      "color_note": "紅色卡面"
+    },
+    {
+      "id": "taishin-jkos",
+      "bank_id": "taishin",
+      "name": "街口聯名卡（豬富卡）",
+      "aliases": [
+        "街口卡",
+        "豬富卡",
+        "台新街口聯名卡"
+      ],
+      "annual_fee_note": "街口晶緻卡正卡NT$3,000、附卡NT$1,500（商務鈦金卡正附卡各NT$4,500）；使用台新電子或行動帳單且生效（需開卡）享免年費（優惠期間2026/1/1~12/31）",
+      "official_url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg038/card001/",
+      "status": "active",
+      "base_rate": 1,
+      "base_rate_exclude_store_ids": [
+        "7-eleven",
+        "familymart",
+        "hilife",
+        "ok-mart"
+      ],
+      "base_rate_exclude_category_ids": [
+        "convenience-store"
+      ],
+      "reward_type": "points",
+      "point_value_twd": 1,
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "回饋為街口幣（1元街口幣=NT$1，當年度幣次年5/31前須用完）；需於街口支付APP綁定街口卡；不回饋項目詳見專屬網頁，未逐項核對；四大超商僅綁街口支付才享1%。",
+      "color": "#D92B22",
+      "color_note": "紅底豬圖，取最大色塊"
+    },
+    {
+      "id": "taishin-pxmart",
+      "bank_id": "taishin",
+      "name": "大全聯信用卡",
+      "aliases": [
+        "台新大全聯卡",
+        "大全聯卡",
+        "原大潤發聯名卡"
+      ],
+      "annual_fee_note": "晶緻卡／御璽卡正卡NT$3,000、附卡NT$1,500；御璽、鈦金卡持卡年度消費滿6萬或6次，其他等級任刷1筆，可折抵次年年費；2026年任刷一筆或綁定台新LINE官方帳號個人化服務免年費",
+      "official_url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg010/card001/",
+      "status": "active",
+      "base_rate": 0.3,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "reward_type": "points",
+      "point_value_twd": 0.1,
+      "user_levels": [],
+      "needs_review": false,
+      "review_note": null,
+      "color": "#0F0F0F",
+      "color_note": "黑底金色，取最大色塊"
+    },
+    {
       "id": "taishin-richart",
       "bank_id": "taishin",
       "name": "台新Richart卡",
@@ -765,6 +1127,142 @@
       "color_note": "銀色金屬漸層，取中間色"
     },
     {
+      "id": "taishin-tkec",
+      "bank_id": "taishin",
+      "name": "燦坤聯名卡",
+      "aliases": [
+        "台新燦坤卡",
+        "燦坤卡",
+        "燦坤3C聯名卡"
+      ],
+      "annual_fee_note": "鈦金卡正卡NT$3,000、附卡NT$1,500；白金卡正卡NT$1,500、附卡NT$750；2026年持卡任刷一筆或綁定台新LINE官方帳號個人化服務免年費",
+      "official_url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg023/card002/",
+      "status": "active",
+      "base_rate": 0.3,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "reward_type": "points",
+      "point_value_twd": 1,
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "回饋為燦坤K幣（1幣可抵NT$1，當年度幣至次年底有效）；非燦坤會員申辦會由卡代扣會費NT$500；官網店外一般消費0.3%寫於活動辦法。",
+      "color": "#231815",
+      "color_note": "黑色卡面；官網卡面圖為兩格動圖，取最後一格"
+    },
+    {
+      "id": "tcb-icash",
+      "bank_id": "tcb",
+      "name": "合庫iCash聯名卡",
+      "aliases": [
+        "合庫icash聯名卡",
+        "icash鈦金聯名卡"
+      ],
+      "annual_fee_note": "年費1,800元，第一年免年費，第二年起前一年度累積消費達8萬元或八筆免年費；申辦電子帳單免年費",
+      "official_url": "https://www.tcb-bank.com.tw/personal-banking/credit-card/intro/overview/icash",
+      "status": "active",
+      "base_rate": 0.3,
+      "reward_type": "cash",
+      "point_value_twd": 1,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "國內一般消費0.3%、國外1.5%，官網未列期間；0.3%為國內基本回饋",
+      "color": "#FCFCFC",
+      "color_note": "白底彩色字樣"
+    },
+    {
+      "id": "tcb-ijoy",
+      "bank_id": "tcb",
+      "name": "合庫i享樂生活卡",
+      "aliases": [
+        "i享樂生活卡",
+        "合庫i享樂",
+        "i享樂卡"
+      ],
+      "annual_fee_note": "年費1,800元，第一年免年費，第二年起前一年度累積消費達8萬元或八筆免年費；申辦電子帳單免年費",
+      "official_url": "https://portal.tcb-bank.com.tw:8443/Campaign/I_Joy_2023/index.html",
+      "status": "active",
+      "base_rate": 1,
+      "reward_type": "cash",
+      "point_value_twd": 1,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "國內一般消費1%、國外2%現金回饋，官網未列期間（頁面另有活動期間至2026年12月31日，用於首刷禮等活動）；年費、回饋與四大通路加碼依官網頁面",
+      "color": "#FEFEFE",
+      "color_note": "白底搭黃色圓形圖樣"
+    },
+    {
+      "id": "tcb-infinite",
+      "bank_id": "tcb",
+      "name": "合庫無限金鑽卡",
+      "aliases": [
+        "合庫無限卡",
+        "無限金鑽卡"
+      ],
+      "annual_fee_note": "正卡15,000元、附卡免年費；第一年免年費，第二年起正附卡前一年度消費滿30萬免年費",
+      "official_url": "https://www.tcb-bank.com.tw/personal-banking/credit-card/intro/overview/infinite",
+      "status": "active",
+      "base_rate": 1,
+      "reward_type": "cash",
+      "point_value_twd": 1,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "國內一般消費1%、國外2.5%現金回饋，官網未列期間；申辦資格需年收入300萬元以上",
+      "color": "#141618",
+      "color_note": "黑底搭金色圖樣"
+    },
+    {
+      "id": "tcb-kanahei-easycard",
+      "bank_id": "tcb",
+      "name": "卡娜赫拉的小動物悠遊聯名卡(環保綠能卡)",
+      "aliases": [
+        "卡娜赫拉悠遊聯名卡",
+        "環保綠能卡",
+        "合庫卡娜赫拉悠遊"
+      ],
+      "annual_fee_note": "年費1,800元，第一年免年費，第二年起前一年度累積消費達8萬元或八筆免年費；申辦電子帳單免年費",
+      "official_url": "https://www.tcb-bank.com.tw/personal-banking/credit-card/intro/overview/kanahei",
+      "status": "active",
+      "base_rate": 1,
+      "reward_type": "cash",
+      "point_value_twd": 1,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "國內外一般消費1%現金回饋，官網未列期間；三大通路加碼官網也未列期間",
+      "color": "#68C099",
+      "color_note": "綠底搭粉紅兔"
+    },
+    {
+      "id": "tcb-kanahei-icash",
+      "bank_id": "tcb",
+      "name": "卡娜赫拉的小動物icash聯名卡(夢想鑽現卡)",
+      "aliases": [
+        "卡娜赫拉icash聯名卡",
+        "夢想鑽現卡",
+        "合庫卡娜赫拉icash"
+      ],
+      "annual_fee_note": "年費1,800元，第一年免年費，第二年起前一年度累積消費達8萬元或八筆免年費；申辦電子帳單免年費",
+      "official_url": "https://www.tcb-bank.com.tw/personal-banking/credit-card/intro/overview/icash-kanahei",
+      "status": "active",
+      "base_rate": 1,
+      "reward_type": "cash",
+      "point_value_twd": 1,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "國內外一般消費1%現金回饋，官網未列期間；網購3%規則官網也未列期間",
+      "color": "#A8D5D7",
+      "color_note": "淺藍底搭粉紅兔"
+    },
+    {
       "id": "tcb-liyi-high",
       "bank_id": "tcb",
       "name": "合庫利High卡",
@@ -783,6 +1281,51 @@
       "user_levels": [],
       "needs_review": true,
       "review_note": "官網「一般消費」定義與排除項目未列細項；全新卡戶／數位申辦加碼屬使用者屬性條件（各加碼1%、每月上限100元），依規則第一版不收錄"
+    },
+    {
+      "id": "tcb-world",
+      "bank_id": "tcb",
+      "name": "合庫世界卡",
+      "aliases": [
+        "合庫世界卡",
+        "TCB World"
+      ],
+      "annual_fee_note": "正卡10,000元、附卡免年費；第一年免年費，第二年起正附卡前一年度消費滿20萬免年費",
+      "official_url": "https://www.tcb-bank.com.tw/personal-banking/credit-card/intro/overview/world-card",
+      "status": "active",
+      "base_rate": 1,
+      "reward_type": "cash",
+      "point_value_twd": 1,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "國內一般消費1%、國外2.1%現金回饋無上限，官網未列期間；申辦資格需年收入200萬元以上",
+      "color": "#272936",
+      "color_note": "深灰黑幾何紋"
+    },
+    {
+      "id": "union-jihe",
+      "bank_id": "union",
+      "name": "聯邦吉鶴卡",
+      "aliases": [
+        "吉鶴卡",
+        "聯邦吉鶴JCB卡",
+        "吉鶴悠遊卡"
+      ],
+      "annual_fee_note": "首年免年費；第二年起申辦電子化帳單免年費，或年消費1萬元（含）以上／10次（含）以上免年費；未達標準正卡、附卡各NT$1,000",
+      "official_url": "https://card.ubot.com.tw/CardDetail/cardDetail202",
+      "status": "active",
+      "base_rate": 1,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "reward_type": "cash",
+      "point_value_twd": 1,
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "限JCB晶緻卡（悠遊或一卡通版）；回饋為刷卡金；國內一般消費1%，帳單須以新台幣請款；一般消費排除項目未逐項核對。",
+      "color": "#F6CD97",
+      "color_note": "和風圖案卡面，無單一主色，取最大色塊（米橘）"
     },
     {
       "id": "union-lai",
@@ -805,6 +1348,29 @@
       "review_note": "官網卡片頁沒寫年費，年費填null；國內基本回饋1% LINE POINTS（1點折合NT$1為推定）；一般消費排除項目未逐項核對。",
       "color": "#A6A8A9",
       "color_note": "2020 極簡版（預設款）銀色拉絲金屬紋，取中間色；另有吉伊卡哇、LABUBU、經典版等款"
+    },
+    {
+      "id": "union-linebank",
+      "bank_id": "union",
+      "name": "聯邦LINE Bank聯名卡",
+      "aliases": [
+        "LINE Bank聯名卡",
+        "聯邦LINE Bank卡",
+        "LINE Bank信用卡"
+      ],
+      "annual_fee_note": "首年免年費（正卡、附卡各NT$1,000）；使用電子化帳單成功且有效期間內免年費，或年消費滿6萬元折抵次年年費",
+      "official_url": "https://card.ubot.com.tw/CardDetail/cardDetail601",
+      "status": "active",
+      "base_rate": 1,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "reward_type": "cash",
+      "point_value_twd": 1,
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "回饋為刷卡金，限折抵刷卡消費；一般消費排除項目未逐項核對；須先於LINE Bank開戶並由LINE Bank行動銀行申請。",
+      "color": "#2C332F",
+      "color_note": "第一款lenini卡深灰；另有紅、綠、橘、粉款"
     },
     {
       "id": "union-m",
@@ -850,6 +1416,28 @@
       "review_note": "回饋為鑽金紅利（1點=現金1元）；官網頁面未列排除項目細項（僅附注意事項連結）；1.2%條款期間為2026/1/1至2026/12/31",
       "color": "#221714",
       "color_note": "官網預設為深棕黑款（另有灰藍花卉款 #52524C）"
+    },
+    {
+      "id": "yuanta-securities",
+      "bank_id": "yuanta",
+      "name": "元大證券聯名卡",
+      "aliases": [
+        "元大證券卡",
+        "元大證券聯名信用卡"
+      ],
+      "annual_fee_note": "鑽石、翡翠、鈦金會員免年費；菁英會員正卡1,800元、附卡900元，辦電子帳單或自扣可免",
+      "official_url": "https://www.yuantabank.com.tw/bank/creditCard/creditCard/in.do?id=461462f877000006fa39",
+      "status": "active",
+      "base_rate": 1.2,
+      "reward_type": "points",
+      "point_value_twd": 1,
+      "base_rate_exclude_store_ids": [],
+      "base_rate_exclude_category_ids": [],
+      "user_levels": [],
+      "needs_review": true,
+      "review_note": "1.2%為菁英會員國內一般消費鑽金紅利，條款期間為115/1/1至115/12/31，之後未公布；1點=1元；鑽石、翡翠、鈦金會籍另有旅遊餐飲加碼，須邀請制或符合會籍，未收錄",
+      "color": "#241A17",
+      "color_note": "深棕黑底搭金色牛圖樣"
     }
   ],
   "categories": [
@@ -916,9 +1504,28 @@
     {
       "id": "transport",
       "name": "交通"
+    },
+    {
+      "id": "travel",
+      "name": "旅遊訂房"
     }
   ],
   "stores": [
+    {
+      "id": "50lan",
+      "name": "50嵐",
+      "aliases": [
+        "五十嵐",
+        "50 lan"
+      ],
+      "category_ids": [
+        "cafe"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
     {
       "id": "7-eleven",
       "name": "7-ELEVEN",
@@ -986,6 +1593,20 @@
       "featured_rank": null
     },
     {
+      "id": "agoda",
+      "name": "Agoda",
+      "aliases": [
+        "安可達"
+      ],
+      "category_ids": [
+        "travel"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "amazon",
       "name": "Amazon",
       "aliases": [
@@ -1019,6 +1640,20 @@
       "featured_rank": null
     },
     {
+      "id": "apple-music",
+      "name": "Apple Music",
+      "aliases": [
+        "蘋果音樂"
+      ],
+      "category_ids": [
+        "streaming"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "apple-store",
       "name": "Apple直營店",
       "aliases": [
@@ -1032,6 +1667,82 @@
       "channels": [
         "offline",
         "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "apple-tv-plus",
+      "name": "Apple TV+",
+      "aliases": [
+        "Apple TV Plus",
+        "蘋果電視"
+      ],
+      "category_ids": [
+        "streaming"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "asahi-buffet",
+      "name": "旭集",
+      "aliases": [
+        "旭集和食集錦",
+        "Asahi"
+      ],
+      "category_ids": [
+        "restaurant"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "att4fun",
+      "name": "ATT 4 FUN",
+      "aliases": [
+        "信義ATT",
+        "ATT"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "autopass",
+      "name": "Autopass車麻吉",
+      "aliases": [
+        "車麻吉",
+        "Autopass"
+      ],
+      "category_ids": [
+        "transport"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "bellavita",
+      "name": "寶麗廣場",
+      "aliases": [
+        "BELLAVITA",
+        "寶麗廣場BELLAVITA"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline"
       ],
       "featured_rank": null
     },
@@ -1052,6 +1763,51 @@
       "featured_rank": null
     },
     {
+      "id": "bigmart",
+      "name": "大買家",
+      "aliases": [
+        "大買家量販",
+        "大買家Big Mart"
+      ],
+      "category_ids": [
+        "hypermarket"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "bolt",
+      "name": "台灣Bolt",
+      "aliases": [
+        "Bolt",
+        "Bolt叫車"
+      ],
+      "category_ids": [
+        "transport"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "booking-com",
+      "name": "Booking.com",
+      "aliases": [
+        "Booking",
+        "繽客"
+      ],
+      "category_ids": [
+        "travel"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "books-com-tw",
       "name": "博客來",
       "aliases": [
@@ -1062,6 +1818,21 @@
         "e-commerce"
       ],
       "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "bossini",
+      "name": "堡獅龍",
+      "aliases": [
+        "Bossini"
+      ],
+      "category_ids": [
+        "apparel"
+      ],
+      "channels": [
+        "offline",
         "online"
       ],
       "featured_rank": null
@@ -1132,11 +1903,86 @@
       "featured_rank": null
     },
     {
+      "id": "catchplay",
+      "name": "CATCHPLAY+",
+      "aliases": [
+        "CatchPlay",
+        "Catchplay Plus"
+      ],
+      "category_ids": [
+        "streaming"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "ching-shin",
+      "name": "清心福全",
+      "aliases": [
+        "清心",
+        "Ching Shin"
+      ],
+      "category_ids": [
+        "cafe"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "citylink",
+      "name": "CITYLINK",
+      "aliases": [
+        "Citylink南港"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "citysuper",
       "name": "city'super",
       "aliases": [],
       "category_ids": [
         "supermarket"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "coco",
+      "name": "CoCo都可",
+      "aliases": [
+        "CoCo",
+        "都可"
+      ],
+      "category_ids": [
+        "cafe"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "colatour",
+      "name": "可樂旅遊",
+      "aliases": [
+        "可樂",
+        "Colatour"
+      ],
+      "category_ids": [
+        "travel"
       ],
       "channels": [
         "offline",
@@ -1274,6 +2120,22 @@
       "featured_rank": null
     },
     {
+      "id": "dingding",
+      "name": "丁丁藥局",
+      "aliases": [
+        "丁丁連鎖藥局",
+        "丁丁"
+      ],
+      "category_ids": [
+        "drugstore"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "disney-plus",
       "name": "Disney+",
       "aliases": [
@@ -1306,12 +2168,61 @@
       "featured_rank": null
     },
     {
+      "id": "donki",
+      "name": "唐吉訶德",
+      "aliases": [
+        "Don Don Donki",
+        "DONKI",
+        "驚安殿堂",
+        "唐吉軻德"
+      ],
+      "category_ids": [
+        "life-goods"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "dream-mall",
+      "name": "夢時代購物中心",
+      "aliases": [
+        "夢時代",
+        "高雄夢時代",
+        "Dream Mall",
+        "統一時代百貨高雄店"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "dream-plaza",
       "name": "統一時代百貨",
       "aliases": [
         "統一時代",
         "DREAM PLAZA",
         "統一時代台北店"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "duty-free",
+      "name": "昇恆昌",
+      "aliases": [
+        "昇恆昌免稅店",
+        "昇恆昌免稅"
       ],
       "category_ids": [
         "department-store"
@@ -1371,6 +2282,52 @@
       "featured_rank": null
     },
     {
+      "id": "evalue",
+      "name": "華城電能EVALUE",
+      "aliases": [
+        "EVALUE",
+        "華城電能",
+        "華城EVALUE"
+      ],
+      "category_ids": [
+        "transport"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "evoasis",
+      "name": "源點EVOASIS",
+      "aliases": [
+        "EVOASIS",
+        "源點充電",
+        "源點"
+      ],
+      "category_ids": [
+        "transport"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "eztravel",
+      "name": "易遊網",
+      "aliases": [
+        "ezTravel"
+      ],
+      "category_ids": [
+        "travel"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "familymart",
       "name": "全家",
       "aliases": [
@@ -1396,6 +2353,22 @@
       ],
       "category_ids": [
         "department-store"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "five-fu",
+      "name": "五福旅遊",
+      "aliases": [
+        "五福旅行社",
+        "五福"
+      ],
+      "category_ids": [
+        "travel"
       ],
       "channels": [
         "offline",
@@ -1451,6 +2424,67 @@
       "featured_rank": null
     },
     {
+      "id": "friday-video",
+      "name": "friDay影音",
+      "aliases": [
+        "friDay Video",
+        "遠傳friDay影音"
+      ],
+      "category_ids": [
+        "streaming"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "fumao-gas",
+      "name": "福懋加油站",
+      "aliases": [
+        "福懋",
+        "福懋石油"
+      ],
+      "category_ids": [
+        "gas-station"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "garden-city",
+      "name": "遠東Garden City",
+      "aliases": [
+        "Garden City",
+        "遠東Garden City大巨蛋",
+        "高雄遠東Garden City"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "giordano",
+      "name": "佐丹奴",
+      "aliases": [
+        "Giordano"
+      ],
+      "category_ids": [
+        "apparel"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "global-mall",
       "name": "Global Mall環球購物中心",
       "aliases": [
@@ -1463,6 +2497,69 @@
       ],
       "channels": [
         "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "global-work",
+      "name": "Global Work",
+      "aliases": [
+        "GLOBAL WORK"
+      ],
+      "category_ids": [
+        "apparel"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "gogoro-network",
+      "name": "Gogoro Network",
+      "aliases": [
+        "Gogoro換電",
+        "GoStation",
+        "Gogoro電池資費"
+      ],
+      "category_ids": [
+        "transport"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "goshare",
+      "name": "GoShare",
+      "aliases": [
+        "Gogoro GoShare",
+        "GoShare共享機車"
+      ],
+      "category_ids": [
+        "transport"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "gosmart",
+      "name": "格上租車",
+      "aliases": [
+        "格上",
+        "GoSmart",
+        "格上Go Smart"
+      ],
+      "category_ids": [
+        "transport"
+      ],
+      "channels": [
+        "offline",
+        "online"
       ],
       "featured_rank": null
     },
@@ -1483,6 +2580,38 @@
       "featured_rank": null
     },
     {
+      "id": "hang-ten",
+      "name": "HANG TEN",
+      "aliases": [
+        "Hang Ten",
+        "漢聖"
+      ],
+      "category_ids": [
+        "apparel"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "hanlai",
+      "name": "漢來美食",
+      "aliases": [
+        "漢來",
+        "Hanlai",
+        "漢來海港"
+      ],
+      "category_ids": [
+        "restaurant"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "hanshin",
       "name": "漢神百貨",
       "aliases": [
@@ -1495,6 +2624,37 @@
       ],
       "channels": [
         "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "hbo-max",
+      "name": "HBO Max",
+      "aliases": [
+        "Max",
+        "HBO"
+      ],
+      "category_ids": [
+        "streaming"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "health-life",
+      "name": "健康人生藥局",
+      "aliases": [
+        "健康人生",
+        "健康人生藥妝"
+      ],
+      "category_ids": [
+        "drugstore"
+      ],
+      "channels": [
+        "offline",
+        "online"
       ],
       "featured_rank": null
     },
@@ -1530,6 +2690,22 @@
       "featured_rank": null
     },
     {
+      "id": "hoi",
+      "name": "hoi好好生活",
+      "aliases": [
+        "hoi",
+        "好好生活"
+      ],
+      "category_ids": [
+        "life-goods"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "hola",
       "name": "HOLA",
       "aliases": [
@@ -1542,6 +2718,77 @@
       ],
       "channels": [
         "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "honhui",
+      "name": "宏匯廣場",
+      "aliases": [
+        "宏匯",
+        "玉山宏匯廣場"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "hotels-com",
+      "name": "Hotels.com",
+      "aliases": [
+        "Hotels"
+      ],
+      "category_ids": [
+        "travel"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "huatai-outlet",
+      "name": "華泰名品城",
+      "aliases": [
+        "華泰",
+        "華泰Outlet",
+        "華泰名品城Outlet"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "icharging",
+      "name": "iCharging",
+      "aliases": [
+        "iCharging充電"
+      ],
+      "category_ids": [
+        "transport"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "iherb",
+      "name": "iHerb",
+      "aliases": [],
+      "category_ids": [
+        "e-commerce"
+      ],
+      "channels": [
         "online"
       ],
       "featured_rank": null
@@ -1581,6 +2828,84 @@
       "featured_rank": null
     },
     {
+      "id": "in89",
+      "name": "in89豪華數位影城",
+      "aliases": [
+        "in89",
+        "in89影城"
+      ],
+      "category_ids": [
+        "cinema"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "irent",
+      "name": "iRent",
+      "aliases": [
+        "和運iRent",
+        "和運租車",
+        "iRent共享汽車"
+      ],
+      "category_ids": [
+        "transport"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "kadomo",
+      "name": "卡多摩",
+      "aliases": [
+        "Kadomo",
+        "卡多摩生活雜貨"
+      ],
+      "category_ids": [
+        "life-goods"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "kanpai",
+      "name": "乾杯",
+      "aliases": [
+        "乾杯燒肉",
+        "Kanpai",
+        "乾杯集團"
+      ],
+      "category_ids": [
+        "restaurant"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "kebuke",
+      "name": "可不可熟成紅茶",
+      "aliases": [
+        "可不可",
+        "Kebuke"
+      ],
+      "category_ids": [
+        "cafe"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "kfc",
       "name": "肯德基",
       "aliases": [
@@ -1612,6 +2937,68 @@
       "featured_rank": null
     },
     {
+      "id": "kkday",
+      "name": "KKday",
+      "aliases": [
+        "KK day"
+      ],
+      "category_ids": [
+        "travel"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "klook",
+      "name": "Klook",
+      "aliases": [
+        "客路",
+        "客路旅行"
+      ],
+      "category_ids": [
+        "travel"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "kmrt",
+      "name": "高雄捷運",
+      "aliases": [
+        "高捷",
+        "Kaohsiung MRT",
+        "高雄輕軌"
+      ],
+      "category_ids": [
+        "transport"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "kuangsan-sogo",
+      "name": "廣三SOGO",
+      "aliases": [
+        "廣三",
+        "廣三SOGO百貨",
+        "台中廣三SOGO"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "kura-sushi",
       "name": "藏壽司",
       "aliases": [
@@ -1620,6 +3007,22 @@
       ],
       "category_ids": [
         "restaurant"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "kyozo",
+      "name": "京站",
+      "aliases": [
+        "京站時尚廣場",
+        "京站Q Square",
+        "Q Square"
+      ],
+      "category_ids": [
+        "department-store"
       ],
       "channels": [
         "offline"
@@ -1659,6 +3062,52 @@
       "featured_rank": null
     },
     {
+      "id": "linego",
+      "name": "LINE GO",
+      "aliases": [
+        "LINE GO叫車"
+      ],
+      "category_ids": [
+        "transport"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "lion-travel",
+      "name": "雄獅旅遊",
+      "aliases": [
+        "雄獅",
+        "Lion Travel",
+        "雄獅旅行社"
+      ],
+      "category_ids": [
+        "travel"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "lopia",
+      "name": "LOPIA",
+      "aliases": [
+        "LOPIA超市",
+        "ロピア"
+      ],
+      "category_ids": [
+        "supermarket"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "louisa",
       "name": "路易莎咖啡",
       "aliases": [
@@ -1667,6 +3116,86 @@
       ],
       "category_ids": [
         "cafe"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "lulus",
+      "name": "Lulus",
+      "aliases": [
+        "LuLus"
+      ],
+      "category_ids": [
+        "apparel"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "luna-plaza",
+      "name": "新月廣場",
+      "aliases": [
+        "新月",
+        "蘭城新月",
+        "蘭城新月廣場"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "mai-wei-deng",
+      "name": "麥味登",
+      "aliases": [
+        "Mai Wei Deng",
+        "麥味登早餐"
+      ],
+      "category_ids": [
+        "restaurant"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "marais",
+      "name": "瑪黑家居",
+      "aliases": [
+        "瑪黑",
+        "MARAIS",
+        "瑪黑家居館"
+      ],
+      "category_ids": [
+        "life-goods"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "matsukiyo",
+      "name": "松本清",
+      "aliases": [
+        "松本清藥妝",
+        "Matsukiyo",
+        "Matsumoto Kiyoshi",
+        "マツモトキヨシ"
+      ],
+      "category_ids": [
+        "drugstore"
       ],
       "channels": [
         "offline",
@@ -1691,6 +3220,50 @@
       "color": "#FFC72C"
     },
     {
+      "id": "meichicheng",
+      "name": "美芝城",
+      "aliases": [
+        "美芝城早餐"
+      ],
+      "category_ids": [
+        "restaurant"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "metrowalk",
+      "name": "大江國際購物中心",
+      "aliases": [
+        "大江",
+        "大江購物中心",
+        "Metrowalk"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "milksha",
+      "name": "迷客夏",
+      "aliases": [
+        "Milksha"
+      ],
+      "category_ids": [
+        "cafe"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "miramar-cinema",
       "name": "美麗華大直影城",
       "aliases": [
@@ -1704,6 +3277,22 @@
       "channels": [
         "offline",
         "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "miramar-mall",
+      "name": "美麗華百樂園",
+      "aliases": [
+        "美麗華",
+        "美麗華購物中心",
+        "Miramar百樂園"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline"
       ],
       "featured_rank": null
     },
@@ -1819,6 +3408,38 @@
       "featured_rank": null
     },
     {
+      "id": "nanfang",
+      "name": "南紡購物中心",
+      "aliases": [
+        "南紡",
+        "台南南紡",
+        "南紡購物"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "napoli",
+      "name": "拿坡里",
+      "aliases": [
+        "拿坡里披薩",
+        "Napoli"
+      ],
+      "category_ids": [
+        "restaurant"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "nco-gas",
       "name": "全國加油站",
       "aliases": [
@@ -1865,6 +3486,55 @@
       "featured_rank": null
     },
     {
+      "id": "new-balance",
+      "name": "New Balance",
+      "aliases": [
+        "NB",
+        "紐巴倫"
+      ],
+      "category_ids": [
+        "apparel"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "nice-plaza",
+      "name": "耐斯廣場",
+      "aliases": [
+        "耐斯",
+        "耐斯NP",
+        "NP廣場"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "nichiyaku",
+      "name": "日藥本舖",
+      "aliases": [
+        "日藥",
+        "日藥本舖藥妝",
+        "Nichiyaku"
+      ],
+      "category_ids": [
+        "drugstore"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "nike",
       "name": "Nike",
       "aliases": [
@@ -1897,6 +3567,38 @@
       "featured_rank": null
     },
     {
+      "id": "noke",
+      "name": "忠泰樂生活",
+      "aliases": [
+        "NOKE",
+        "NOKE忠泰樂生活"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "ntmrt",
+      "name": "新北捷運",
+      "aliases": [
+        "New Taipei Metro",
+        "新北環狀線",
+        "淡海輕軌",
+        "安坑輕軌"
+      ],
+      "category_ids": [
+        "transport"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "ok-mart",
       "name": "OK超商",
       "aliases": [
@@ -1912,12 +3614,41 @@
       "featured_rank": null
     },
     {
+      "id": "pacific-dept",
+      "name": "太平洋百貨",
+      "aliases": [
+        "太平洋",
+        "Pacific Department Store"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "pchome-24h",
       "name": "PChome 24h購物",
       "aliases": [
         "PChome",
         "24h購物",
         "網路家庭"
+      ],
+      "category_ids": [
+        "e-commerce"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "pinkoi",
+      "name": "Pinkoi",
+      "aliases": [
+        "品聚"
       ],
       "category_ids": [
         "e-commerce"
@@ -1962,11 +3693,42 @@
       "featured_rank": null
     },
     {
+      "id": "prime-video",
+      "name": "Prime Video",
+      "aliases": [
+        "亞馬遜影音",
+        "Amazon Prime Video"
+      ],
+      "category_ids": [
+        "streaming"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "puma",
+      "name": "PUMA",
+      "aliases": [
+        "彪馬"
+      ],
+      "category_ids": [
+        "apparel"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "pxmart",
       "name": "全聯福利中心",
       "aliases": [
         "全聯",
-        "PX Mart"
+        "PX Mart",
+        "大全聯"
       ],
       "category_ids": [
         "supermarket"
@@ -1976,6 +3738,21 @@
       ],
       "featured_rank": 5,
       "color": "#142280"
+    },
+    {
+      "id": "q-burger",
+      "name": "Q Burger",
+      "aliases": [
+        "Q Burger早午餐",
+        "Q漢堡"
+      ],
+      "category_ids": [
+        "restaurant"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
     },
     {
       "id": "rakuten-ichiba",
@@ -2006,6 +3783,100 @@
       "channels": [
         "offline",
         "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "ruten",
+      "name": "露天市集",
+      "aliases": [
+        "露天拍賣",
+        "露天",
+        "Ruten"
+      ],
+      "category_ids": [
+        "e-commerce"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "sanfu",
+      "name": "山富旅遊",
+      "aliases": [
+        "山富",
+        "山富旅行社"
+      ],
+      "category_ids": [
+        "travel"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "sapporo-drug",
+      "name": "札幌藥妝",
+      "aliases": [
+        "札幌藥妝店",
+        "Sapporo Drug Store"
+      ],
+      "category_ids": [
+        "drugstore"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "settour",
+      "name": "東南旅遊",
+      "aliases": [
+        "東南旅行社",
+        "Settour"
+      ],
+      "category_ids": [
+        "travel"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "shein",
+      "name": "SHEIN",
+      "aliases": [
+        "希音",
+        "Shein"
+      ],
+      "category_ids": [
+        "e-commerce",
+        "apparel"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "shin-kong-cinemas",
+      "name": "新光影城",
+      "aliases": [
+        "Shin Kong Cinemas"
+      ],
+      "category_ids": [
+        "cinema"
+      ],
+      "channels": [
+        "offline"
       ],
       "featured_rank": null
     },
@@ -2043,6 +3914,22 @@
       "featured_rank": null
     },
     {
+      "id": "showtime-life",
+      "name": "秀泰生活",
+      "aliases": [
+        "秀泰生活廣場",
+        "Showtime Plaza",
+        "秀泰廣場"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "simple-mart",
       "name": "美廉社",
       "aliases": [
@@ -2074,6 +3961,38 @@
       ],
       "featured_rank": 11,
       "color": "#E50012"
+    },
+    {
+      "id": "skm-park-outlets",
+      "name": "SKM Park Outlets",
+      "aliases": [
+        "新光三越Park Outlets",
+        "SKM Park",
+        "高雄草衙SKM Park Outlets"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "smile-gas",
+      "name": "統一速邁樂",
+      "aliases": [
+        "速邁樂",
+        "統一速邁樂加油站",
+        "Smile加油站"
+      ],
+      "category_ids": [
+        "gas-station"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
     },
     {
       "id": "sogo",
@@ -2126,12 +4045,58 @@
       "color": "#00704A"
     },
     {
+      "id": "studio-a",
+      "name": "STUDIO A",
+      "aliases": [
+        "Straight A",
+        "STUDIO A Apple授權經銷"
+      ],
+      "category_ids": [
+        "home-electronics"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "subway",
       "name": "SUBWAY",
       "aliases": [
         "潛艇堡",
         "賽百味",
         "Subway潛艇堡"
+      ],
+      "category_ids": [
+        "restaurant"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "sukiya",
+      "name": "食其家",
+      "aliases": [
+        "すき家",
+        "Sukiya"
+      ],
+      "category_ids": [
+        "restaurant"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "sushi-express",
+      "name": "爭鮮",
+      "aliases": [
+        "爭鮮迴轉壽司",
+        "Sushi Express"
       ],
       "category_ids": [
         "restaurant"
@@ -2150,6 +4115,54 @@
       ],
       "category_ids": [
         "restaurant"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "syntrend",
+      "name": "三創生活",
+      "aliases": [
+        "三創",
+        "三創生活園區",
+        "Syntrend"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "tail",
+      "name": "特爾電力",
+      "aliases": [
+        "TAIL",
+        "特爾",
+        "特爾電力充電"
+      ],
+      "category_ids": [
+        "transport"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "taimall",
+      "name": "台茂購物中心",
+      "aliases": [
+        "台茂",
+        "台茂南崁",
+        "台茂購物"
+      ],
+      "category_ids": [
+        "department-store"
       ],
       "channels": [
         "offline"
@@ -2206,6 +4219,22 @@
       "featured_rank": null
     },
     {
+      "id": "takashimaya",
+      "name": "大葉高島屋",
+      "aliases": [
+        "高島屋",
+        "大葉高島屋百貨",
+        "Takashimaya"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "taobao",
       "name": "淘寶網",
       "aliases": [
@@ -2239,6 +4268,53 @@
       "featured_rank": null
     },
     {
+      "id": "tcmrt",
+      "name": "臺中捷運",
+      "aliases": [
+        "中捷",
+        "台中捷運",
+        "Taichung MRT"
+      ],
+      "category_ids": [
+        "transport"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "temu",
+      "name": "Temu",
+      "aliases": [
+        "拼多多海外版"
+      ],
+      "category_ids": [
+        "e-commerce"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "tesla",
+      "name": "特斯拉",
+      "aliases": [
+        "Tesla",
+        "TESLA充電",
+        "特斯拉超充",
+        "Tesla Supercharger"
+      ],
+      "category_ids": [
+        "transport"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "test-rite",
       "name": "特力屋",
       "aliases": [
@@ -2251,6 +4327,22 @@
       "channels": [
         "offline",
         "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "thai-town",
+      "name": "瓦城",
+      "aliases": [
+        "瓦城泰統",
+        "Thai Town",
+        "瓦城泰國料理"
+      ],
+      "category_ids": [
+        "restaurant"
+      ],
+      "channels": [
+        "offline"
       ],
       "featured_rank": null
     },
@@ -2288,6 +4380,52 @@
       "featured_rank": null
     },
     {
+      "id": "tokiya",
+      "name": "陶板屋",
+      "aliases": [
+        "Tokiya",
+        "陶板屋和風創作料理"
+      ],
+      "category_ids": [
+        "restaurant"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "tomods",
+      "name": "三友藥妝",
+      "aliases": [
+        "三友藥妝Tomods",
+        "Tomods",
+        "三友Tomods"
+      ],
+      "category_ids": [
+        "drugstore"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "tp-tea",
+      "name": "茶湯會",
+      "aliases": [
+        "TP Tea"
+      ],
+      "category_ids": [
+        "cafe"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "tra",
       "name": "台鐵",
       "aliases": [
@@ -2302,6 +4440,21 @@
       ],
       "channels": [
         "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "trip-com",
+      "name": "Trip.com",
+      "aliases": [
+        "攜程",
+        "Trip com"
+      ],
+      "category_ids": [
+        "travel"
+      ],
+      "channels": [
         "online"
       ],
       "featured_rank": null
@@ -2361,6 +4514,35 @@
       ],
       "category_ids": [
         "apparel"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "upower",
+      "name": "U-POWER",
+      "aliases": [
+        "裕電U-POWER"
+      ],
+      "category_ids": [
+        "transport"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "utaggo",
+      "name": "uTagGo",
+      "aliases": [
+        "uTagGo停車"
+      ],
+      "category_ids": [
+        "transport"
       ],
       "channels": [
         "offline",
@@ -2437,6 +4619,22 @@
       "featured_rank": null
     },
     {
+      "id": "wemo",
+      "name": "WeMo Scooter",
+      "aliases": [
+        "WeMo",
+        "威摩",
+        "WeMo共享機車"
+      ],
+      "category_ids": [
+        "transport"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "wowprime",
       "name": "王品",
       "aliases": [
@@ -2464,6 +4662,24 @@
       ],
       "channels": [
         "offline"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "xiaomi",
+      "name": "小米台灣",
+      "aliases": [
+        "小米",
+        "Xiaomi",
+        "小米官方商城",
+        "小米之家"
+      ],
+      "category_ids": [
+        "home-electronics"
+      ],
+      "channels": [
+        "offline",
+        "online"
       ],
       "featured_rank": null
     },
@@ -2501,6 +4717,20 @@
       "featured_rank": null
     },
     {
+      "id": "yoshinoya",
+      "name": "吉野家",
+      "aliases": [
+        "Yoshinoya"
+      ],
+      "category_ids": [
+        "restaurant"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "youtube-premium",
       "name": "YouTube Premium",
       "aliases": [
@@ -2517,6 +4747,37 @@
       "featured_rank": null
     },
     {
+      "id": "yoxi",
+      "name": "Yoxi",
+      "aliases": [
+        "Yoxi叫車",
+        "Yoxi計程車"
+      ],
+      "category_ids": [
+        "transport"
+      ],
+      "channels": [
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "yuchuan",
+      "name": "佑全保健藥妝",
+      "aliases": [
+        "佑全",
+        "佑全藥局"
+      ],
+      "category_ids": [
+        "drugstore"
+      ],
+      "channels": [
+        "offline",
+        "online"
+      ],
+      "featured_rank": null
+    },
+    {
       "id": "zara",
       "name": "ZARA",
       "aliases": [
@@ -2528,6 +4789,22 @@
       "channels": [
         "offline",
         "online"
+      ],
+      "featured_rank": null
+    },
+    {
+      "id": "zhongyou",
+      "name": "中友百貨",
+      "aliases": [
+        "中友",
+        "台中中友",
+        "中友百貨公司"
+      ],
+      "category_ids": [
+        "department-store"
+      ],
+      "channels": [
+        "offline"
       ],
       "featured_rank": null
     }
@@ -2703,7 +4980,10 @@
       "card_id": "cathay-cube",
       "scope": {
         "store_ids": [
-          "fpg-oil"
+          "fpg-oil",
+          "taya-gas",
+          "smile-gas",
+          "fumao-gas"
         ],
         "category_ids": [],
         "exclude_store_ids": [],
@@ -2780,7 +5060,41 @@
       "card_id": "cathay-cube",
       "scope": {
         "store_ids": [
-          "skm"
+          "skm",
+          "sogo",
+          "garden-city",
+          "fe21",
+          "taipei-101",
+          "breeze",
+          "dream-plaza",
+          "eslite",
+          "kyozo",
+          "lalaport",
+          "bigcity",
+          "zhongyou",
+          "kuangsan-sogo",
+          "nanfang",
+          "dream-mall",
+          "hanshin",
+          "showtime-life",
+          "global-mall",
+          "huatai-outlet",
+          "mitsui-outlet",
+          "bellavita",
+          "att4fun",
+          "miramar-mall",
+          "noke",
+          "takashimaya",
+          "honhui",
+          "taimall",
+          "metrowalk",
+          "nice-plaza",
+          "luna-plaza",
+          "citylink",
+          "pacific-dept",
+          "cosmed",
+          "watsons",
+          "skm-park-outlets"
         ],
         "category_ids": [],
         "exclude_store_ids": [],
@@ -2800,7 +5114,7 @@
       "requires_plan": "樂饗購",
       "valid_from": "2026-01-01",
       "valid_to": "2026-12-31",
-      "conditions": "簽單特店名為新光三越（不含店中櫃）；L2需App繳卡費/自動扣繳，L3需財管貴賓",
+      "conditions": "簽單特店名須為指定百貨（不含店中櫃）；統一時代台北店不含DREAM PLAZA；L2需App繳卡費/自動扣繳，L3需財管貴賓",
       "source_url": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list/",
       "last_verified": "2026-11-19",
       "needs_review": false,
@@ -2831,7 +5145,12 @@
       "card_id": "cathay-cube",
       "scope": {
         "store_ids": [
-          "thsr"
+          "thsr",
+          "uber",
+          "yoxi",
+          "taiwan-taxi",
+          "irent",
+          "gosmart"
         ],
         "category_ids": [],
         "exclude_store_ids": [],
@@ -3146,6 +5465,53 @@
       "tier_basis": null
     },
     {
+      "id": "cathay-cube-015",
+      "card_id": "cathay-cube",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "upower",
+          "icharging",
+          "evoasis",
+          "evalue",
+          "tail",
+          "autopass",
+          "utaggo",
+          "wanjiafu",
+          "lopia",
+          "ikea"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 2,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": true,
+      "caps": [],
+      "payment_methods": [
+        "physical",
+        "apple_pay",
+        "google_pay",
+        "samsung_pay",
+        "garmin_pay"
+      ],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": "集精選",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "conditions": "集精選：充電站、停車、量販超市、IKEA；限CUBE卡直刷或Apple/Google/Samsung/Garmin Pay",
+      "source_url": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list/",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "車麻吉限透過車麻吉App綁卡付款、uTagGo不含月租停車、萬家福(樂家康)不含線上購物與美食街、LOPIA不含新光三越及遠東Garden City店；充電站含指定商戶經綠界／藍新支付平台之交易。",
+      "quota_limited": false,
+      "spend_threshold": null
+    },
+    {
       "id": "cathay-shopee-001",
       "card_id": "cathay-shopee",
       "scope": {
@@ -3208,6 +5574,255 @@
       "review_note": "限週三六才有，格式無法表達星期條件，暫設不參與排序；官網寫『最高2%』，未說明是否含基本回饋，依規定照字面填2並標待確認；滿額6%限LINE Pay Visa卡。 2026-11-27 查：官網尚未公布 2027 年權益；活動頁確認大樹藥局活動期間為2026/9/1-2026/12/31。",
       "quota_limited": false,
       "spend_threshold": null
+    },
+    {
+      "id": "ctbc-sogo-001",
+      "card_id": "ctbc-sogo",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "sogo"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 3,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": true,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 2500,
+          "period": "month",
+          "unit": "twd",
+          "applies_to_rate": 2.5
+        }
+      ],
+      "payment_methods": [
+        "physical",
+        "apple_pay",
+        "google_pay",
+        "line_pay"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-07-01",
+      "valid_to": "2026-12-31",
+      "conditions": "遠東SOGO店內：基本0.5%+加碼2.5%；10月起加碼月上限依卡等（御璽2,500元起）；限實體卡或綁定支付",
+      "source_url": "https://mkt.ctbcbank.com/long/creditcard/CS/index.html",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "2026/7/1~9/30店內3%無上限，10/1~12/31加碼設月上限：御璽2,500元、無限7,500元、鼎尊無限25,000元（本規則取最低的御璽卡）；店內以發票印有遠東SOGO或太平洋崇光百貨者為準。",
+      "quota_limited": false,
+      "spend_threshold": null
+    },
+    {
+      "id": "ctbc-uniopen-001",
+      "card_id": "ctbc-uniopen",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "7-eleven",
+          "starbucks",
+          "cosmed",
+          "wanjiafu",
+          "mister-donut",
+          "dream-plaza",
+          "dream-mall",
+          "smile-gas",
+          "books-com-tw",
+          "yahoo-shopping"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 3,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": true,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 500,
+          "period": "month",
+          "unit": "points",
+          "applies_to_rate": 2
+        }
+      ],
+      "payment_methods": [],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-09-01",
+      "valid_to": "2026-12-31",
+      "conditions": "統一企業集團：國內一般消費1%+加碼2%；加碼每戶月上限500點；免領券",
+      "source_url": "https://mkt.ctbcbank.com/long/creditcard/N2025052600033_01/index.html",
+      "last_verified": "2026-11-27",
+      "needs_review": false,
+      "review_note": null,
+      "quota_limited": false,
+      "spend_threshold": null
+    },
+    {
+      "id": "ctbc-uniopen-002",
+      "card_id": "ctbc-uniopen",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "7-eleven",
+          "starbucks",
+          "cosmed",
+          "wanjiafu",
+          "mister-donut",
+          "dream-plaza",
+          "dream-mall",
+          "smile-gas",
+          "books-com-tw",
+          "yahoo-shopping"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 7,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": true,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 500,
+          "period": "month",
+          "unit": "points",
+          "applies_to_rate": 2
+        },
+        {
+          "kind": "reward",
+          "amount": 150,
+          "period": "month",
+          "unit": "points",
+          "applies_to_rate": 4
+        }
+      ],
+      "payment_methods": [
+        "icash_pay"
+      ],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-09-01",
+      "valid_to": "2026-12-31",
+      "conditions": "統一企業集團綁icash Pay單筆滿199元：1%+2%+icash Pay加碼4%；各加碼設月上限",
+      "source_url": "https://mkt.ctbcbank.com/long/creditcard/N2025052600033_01/index.html",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "官網寫統一集團品牌最高11%（另含踩點任務加碼4%需消費多個品牌，未納入）；7%=1+2+4為各項加碼相加，官網未明寫可疊加。 官網寫icash Pay加碼每月總回饋上限300萬點，額滿依交易時間判定，故設為限量、不參與排序。",
+      "quota_limited": true,
+      "spend_threshold": {
+        "period": "per_txn",
+        "per_txn_amount": 199,
+        "total_amount": null,
+        "min_count": 1
+      }
+    },
+    {
+      "id": "dbs-eco-001",
+      "card_id": "dbs-eco",
+      "scope": {
+        "store_ids": [],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "all_stores": true,
+        "exclude_category_ids": []
+      },
+      "rate": 3,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 500,
+          "period": "month",
+          "unit": "twd",
+          "applies_to_rate": 2
+        }
+      ],
+      "payment_methods": [],
+      "requires_registration": true,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-09-01",
+      "valid_to": "2026-12-31",
+      "conditions": "星願集刷：當月集滿5筆各888元，2%加碼+1%基本；月上限500元",
+      "source_url": "https://www.dbs.com.tw/personal-zh/cards/dbs_eco/index.html",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "官網寫最高3%（含eco卡原權益1%），每人每月回饋上限500元刷卡金；須月月登錄",
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": false,
+      "channels": [],
+      "spend_threshold": {
+        "period": "month",
+        "per_txn_amount": 888,
+        "total_amount": null,
+        "min_count": 5
+      },
+      "quota_limited": false
+    },
+    {
+      "id": "dbs-eco-002",
+      "card_id": "dbs-eco",
+      "scope": {
+        "store_ids": [
+          "klook",
+          "thsr",
+          "irent"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "all_stores": false,
+        "exclude_category_ids": []
+      },
+      "rate": 5,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 1000,
+          "period": "month",
+          "unit": "twd",
+          "applies_to_rate": null
+        }
+      ],
+      "payment_methods": [],
+      "requires_registration": true,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-09-01",
+      "valid_to": "2026-12-31",
+      "conditions": "指定國旅通路月累積滿2萬並登錄，最高5%；月上限1,000元；限量500名",
+      "source_url": "https://www.dbs.com.tw/personal-zh/cards/dbs_eco/index.html",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "官網寫「最高5%」，未明示是否含eco卡基本1%；指定國旅通路另含國內飯店住宿、iRent租車、六福村，未納入；每月限量500名",
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": false,
+      "channels": [],
+      "spend_threshold": {
+        "period": "month",
+        "per_txn_amount": null,
+        "total_amount": 20000,
+        "min_count": 1
+      },
+      "quota_limited": true
     },
     {
       "id": "esun-e-card-001",
@@ -3349,6 +5964,266 @@
       "last_verified": "2026-11-23",
       "needs_review": false,
       "review_note": null,
+      "quota_limited": false,
+      "spend_threshold": null
+    },
+    {
+      "id": "esun-e-card-004",
+      "card_id": "esun-e-card",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "tail",
+          "tesla",
+          "gosmart",
+          "irent",
+          "goshare",
+          "wemo",
+          "gogoro-network"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 5,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": true,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 250,
+          "period": "billing_cycle",
+          "unit": "points",
+          "applies_to_rate": 4.5
+        }
+      ],
+      "payment_methods": [],
+      "channels": [],
+      "requires_registration": true,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-07-01",
+      "valid_to": "2026-12-31",
+      "conditions": "環保有機e起來：基本0.5%+加碼4.5%；需登錄、帳單e化＋自動扣繳；加碼每期上限250點",
+      "source_url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/e-card",
+      "last_verified": "2026-11-27",
+      "needs_review": false,
+      "review_note": null,
+      "quota_limited": false,
+      "spend_threshold": null
+    },
+    {
+      "id": "esun-icash-001",
+      "card_id": "esun-icash",
+      "scope": {
+        "all_stores": true,
+        "store_ids": [],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 1,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": false,
+      "caps": [],
+      "payment_methods": [
+        "icash_pay"
+      ],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-07-01",
+      "valid_to": "2026-12-31",
+      "conditions": "綁定icash Pay新增一般消費1%OPENPOINT，回饋無上限；限本國人",
+      "source_url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/icash-card",
+      "last_verified": "2026-11-27",
+      "needs_review": false,
+      "review_note": null,
+      "quota_limited": false,
+      "spend_threshold": null
+    },
+    {
+      "id": "esun-icash-002",
+      "card_id": "esun-icash",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "7-eleven"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 7,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": false,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 200,
+          "period": "month",
+          "unit": "points",
+          "applies_to_rate": 6
+        }
+      ],
+      "payment_methods": [
+        "icash_pay"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "requires_registration": true,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-07-01",
+      "valid_to": "2026-12-31",
+      "conditions": "綁icash Pay於7-ELEVEN實體門市：基本1%+登錄加碼6%；每月限量6,000名；加碼月上限200點",
+      "source_url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/icash-card",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "登錄名額每月6,000名額滿為止，登錄頁網址官網未單獨列出；7%=1%+6%（官網卡片列「最高7%」）。",
+      "quota_limited": true,
+      "spend_threshold": null
+    },
+    {
+      "id": "esun-icash-003",
+      "card_id": "esun-icash",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "wanjiafu"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 5,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": false,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 150,
+          "period": "month",
+          "unit": "points",
+          "applies_to_rate": 5
+        }
+      ],
+      "payment_methods": [
+        "icash_pay"
+      ],
+      "channels": [],
+      "requires_registration": true,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-09-10",
+      "valid_to": "2026-12-31",
+      "conditions": "指定週五至週日綁icash Pay於萬家福量販店、樂家康超市、萬家福線上購物（含家速配）登錄享5%；月上限150點",
+      "source_url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/icash-card",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "每月限量1,200名；官網未說明5%是否含1%；活動日期為指定週末；活動說明含萬家福線上購物，但注意事項另列「萬家福線上商城」不適用，兩處是否同指官網未釐清。",
+      "quota_limited": true,
+      "spend_threshold": null
+    },
+    {
+      "id": "esun-nissan-001",
+      "card_id": "esun-nissan",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "cpc"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 5,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": false,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 300,
+          "period": "billing_cycle",
+          "unit": "points",
+          "applies_to_rate": 4.8
+        }
+      ],
+      "payment_methods": [],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-07-01",
+      "valid_to": "2026-12-31",
+      "conditions": "當期帳單新增一般消費滿5,000元：中油直營站基本0.2%+4.8%；每期加碼上限300點",
+      "source_url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/co-branded-card/nissan-card",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "限實體卡或綁中油Pay；LINE Pay、街口等第三方支付不適用；需先達當期一般消費5,000元，故不參與排序。",
+      "quota_limited": false,
+      "spend_threshold": {
+        "period": "billing_cycle",
+        "per_txn_amount": null,
+        "total_amount": 5000,
+        "min_count": 1
+      }
+    },
+    {
+      "id": "esun-only-001",
+      "card_id": "esun-only",
+      "scope": {
+        "all_stores": true,
+        "store_ids": [],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 0.4,
+      "rate_tiers": [
+        {
+          "name": "Level 1",
+          "rate": 0.4
+        },
+        {
+          "name": "Level 2",
+          "rate": 0.8
+        },
+        {
+          "name": "Level 3",
+          "rate": 1.6
+        },
+        {
+          "name": "Level 4",
+          "rate": 2.4
+        },
+        {
+          "name": "Level 5",
+          "rate": 3.2
+        }
+      ],
+      "tier_basis": "user_level",
+      "rank_eligible": true,
+      "caps": [],
+      "payment_methods": [],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "conditions": "基本0.4%+紅利倍多芬加贈（Level2~5加贈0.4/1.2/2/2.8%）；加贈歸戶每期上限1,500點；分期不回饋",
+      "source_url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/only-card",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "等級依年度累積消費（Level2滿1.68萬、Level3滿16.8萬、Level4滿38.8萬、Level5滿68.8萬）；加贈上限因等級而異，無法逐級填入caps。",
       "quota_limited": false,
       "spend_threshold": null
     },
@@ -3583,7 +6458,16 @@
           "taobao",
           "net",
           "showtime",
-          "fpg-oil"
+          "fpg-oil",
+          "garden-city",
+          "showtime-life",
+          "duty-free",
+          "hoi",
+          "kadomo",
+          "xiaomi",
+          "huatai-outlet",
+          "tesla",
+          "skm-park-outlets"
         ],
         "category_ids": [],
         "exclude_store_ids": [],
@@ -3665,7 +6549,16 @@
           "taobao",
           "net",
           "showtime",
-          "fpg-oil"
+          "fpg-oil",
+          "garden-city",
+          "showtime-life",
+          "duty-free",
+          "hoi",
+          "kadomo",
+          "xiaomi",
+          "huatai-outlet",
+          "tesla",
+          "skm-park-outlets"
         ],
         "category_ids": [],
         "exclude_store_ids": [],
@@ -3747,7 +6640,16 @@
           "taobao",
           "net",
           "showtime",
-          "fpg-oil"
+          "fpg-oil",
+          "garden-city",
+          "showtime-life",
+          "duty-free",
+          "hoi",
+          "kadomo",
+          "xiaomi",
+          "huatai-outlet",
+          "tesla",
+          "skm-park-outlets"
         ],
         "category_ids": [],
         "exclude_store_ids": [],
@@ -3785,6 +6687,56 @@
       "review_note": "UP選需符合任務（上月刷卡≥3萬且平均資產≥30萬）或花149點訂閱，格式無法表達每月條件，故不參與排序。 2026-11-27 查：官網尚未公布 2027 年權益。",
       "quota_limited": false,
       "spend_threshold": null
+    },
+    {
+      "id": "esun-unicard-004",
+      "card_id": "esun-unicard",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "pxmart"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 10,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": false,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 100,
+          "period": "day",
+          "unit": "points",
+          "applies_to_rate": null
+        }
+      ],
+      "payment_methods": [
+        "pxpay_plus",
+        "pxpay"
+      ],
+      "channels": [
+        "offline"
+      ],
+      "requires_registration": true,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-09-01",
+      "valid_to": "2026-12-31",
+      "conditions": "週三玉山日：綁全支付或PX Pay單筆滿1,000元送100點；每週三上限100點；需領取優惠",
+      "source_url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "限每週三、需於玉山Wallet領取優惠；10%=100點/單筆滿1,000元（1點=1元）。",
+      "quota_limited": false,
+      "spend_threshold": {
+        "period": "per_txn",
+        "per_txn_amount": 1000,
+        "total_amount": null,
+        "min_count": 1
+      }
     },
     {
       "id": "feib-happy-001",
@@ -3839,6 +6791,61 @@
       "channels": [],
       "spend_threshold": null,
       "quota_limited": true
+    },
+    {
+      "id": "feib-ya-plus-001",
+      "card_id": "feib-ya-plus",
+      "scope": {
+        "store_ids": [
+          "ikea",
+          "global-mall",
+          "dream-plaza",
+          "lalaport",
+          "wanjiafu",
+          "xiaobei",
+          "taiwan-taxi",
+          "uber",
+          "books-com-tw",
+          "eslite",
+          "dashu"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "all_stores": false,
+        "exclude_category_ids": []
+      },
+      "rate": 4,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 200,
+          "period": "billing_cycle",
+          "unit": "twd",
+          "applies_to_rate": 3.5
+        }
+      ],
+      "payment_methods": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": "遠銀帳戶自動扣繳",
+      "valid_from": "2026-11-27",
+      "valid_to": null,
+      "conditions": "指定商店最高4%；須自扣且次期一般消費滿3,000；加碼每期上限200元",
+      "source_url": "https://www.feib.com.tw/upload/creditcard/YACard/page2.html",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "官網未列此項回饋的活動期間與起始日，valid_from 暫填查證日；須本期帳單以遠銀存款帳戶自動扣款成功、次期帳單一般消費累積滿3,000元；僅限實體門市及官方購物網站/App；官網另有「國內各大指定餐廳」與「國內加油」但未列名單，不擴大適用範圍，故未收錄；商店名單依官網指定商店列表節錄，部分未收錄",
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": false,
+      "channels": [],
+      "spend_threshold": {
+        "period": "billing_cycle",
+        "per_txn_amount": null,
+        "total_amount": 3000,
+        "min_count": 1
+      },
+      "quota_limited": false
     },
     {
       "id": "firstbank-ileo-001",
@@ -3966,6 +6973,90 @@
         "total_amount": null,
         "min_count": 1
       },
+      "quota_limited": false
+    },
+    {
+      "id": "firstbank-ipass-001",
+      "card_id": "firstbank-ipass",
+      "scope": {
+        "store_ids": [
+          "uber-eats",
+          "foodpanda",
+          "mos-burger"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "all_stores": false,
+        "exclude_category_ids": []
+      },
+      "rate": 5,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 200,
+          "period": "month",
+          "unit": "twd",
+          "applies_to_rate": null
+        }
+      ],
+      "payment_methods": [],
+      "requires_registration": true,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-07-01",
+      "valid_to": "2026-12-31",
+      "conditions": "外送儲值5%；當月滿5,000元並登錄；每月上限200元；限量1,200份",
+      "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690688542",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "官網寫5%刷卡金，未明示是否含基本1%；限於Uber Eats、foodpanda、MOS order線上儲值，帳單須顯示指定交易名稱；每月22日起逐月登錄；Uber One會員費及Uber交易不適用",
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": false,
+      "channels": [
+        "online"
+      ],
+      "spend_threshold": {
+        "period": "month",
+        "per_txn_amount": null,
+        "total_amount": 5000,
+        "min_count": 1
+      },
+      "quota_limited": true
+    },
+    {
+      "id": "firstbank-ipass-002",
+      "card_id": "firstbank-ipass",
+      "scope": {
+        "store_ids": [
+          "mai-wei-deng",
+          "q-burger",
+          "meichicheng",
+          "subway"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "all_stores": false,
+        "exclude_category_ids": []
+      },
+      "rate": 5,
+      "caps": [],
+      "payment_methods": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-11-27",
+      "valid_to": null,
+      "conditions": "歐嗨喲5%早安吧：麥味登、Q Burger、美芝城、Subway吃早餐享5%",
+      "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690688542",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "官網摘要未列此活動的期間、上限、是否登錄與是否含基本1%，valid_from 暫填查證日；詳細條件待確認，故不參與排序",
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": false,
+      "channels": [],
+      "spend_threshold": null,
       "quota_limited": false
     },
     {
@@ -4459,6 +7550,62 @@
       "quota_limited": true
     },
     {
+      "id": "mega-one-004",
+      "card_id": "mega-one",
+      "scope": {
+        "store_ids": [
+          "agoda",
+          "booking-com",
+          "hotels-com",
+          "trip-com",
+          "klook",
+          "kkday",
+          "eztravel",
+          "lion-travel",
+          "settour",
+          "five-fu",
+          "colatour",
+          "sanfu"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "all_stores": false,
+        "exclude_category_ids": []
+      },
+      "rate": 2,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 200,
+          "period": "month",
+          "unit": "twd",
+          "applies_to_rate": 1
+        }
+      ],
+      "payment_methods": [],
+      "requires_registration": true,
+      "registration_url": null,
+      "requires_plan": "電子帳單＋帳戶自動扣繳",
+      "valid_from": "2026-10-01",
+      "valid_to": "2026-12-31",
+      "conditions": "優惠自由選旅遊假期加碼1%；每月登錄、每通路限2,500名；每月上限200元",
+      "source_url": "https://www.megabank.com.tw/personal/credit-card/card/overview/mega-one",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "須每月擇一類登錄；當月新增一般消費需達3筆；2%＝基本0.5%+電子帳單0.5%+加碼1%；官網另含「國外或外幣消費」未納入",
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": true,
+      "channels": [],
+      "spend_threshold": {
+        "period": "month",
+        "per_txn_amount": null,
+        "total_amount": null,
+        "min_count": 3
+      },
+      "quota_limited": true
+    },
+    {
       "id": "rakuten-panda-j-001",
       "card_id": "rakuten-panda-j",
       "scope": {
@@ -4548,6 +7695,97 @@
       "quota_limited": false
     },
     {
+      "id": "sinopac-cashback-jcb-001",
+      "card_id": "sinopac-cashback-jcb",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "hanshin",
+          "sogo",
+          "fe21",
+          "shopee",
+          "momo-shop",
+          "pchome-24h",
+          "etmall",
+          "yahoo-shopping",
+          "friday-shopping",
+          "rakuten-ichiba",
+          "amazon",
+          "coupang"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 4,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": true,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 300,
+          "period": "billing_cycle",
+          "unit": "twd",
+          "applies_to_rate": 3
+        }
+      ],
+      "payment_methods": [],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-07-01",
+      "valid_to": "2027-03-31",
+      "conditions": "特選通路國內1%+加碼3%；需電子帳單＋永豐帳戶自扣；加碼每期上限300元",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/cashcardJCB.html",
+      "last_verified": "2026-11-27",
+      "needs_review": false,
+      "review_note": null,
+      "quota_limited": false,
+      "spend_threshold": null
+    },
+    {
+      "id": "sinopac-cashback-jcb-002",
+      "card_id": "sinopac-cashback-jcb",
+      "scope": {
+        "all_stores": true,
+        "store_ids": [],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 4,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": false,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 300,
+          "period": "billing_cycle",
+          "unit": "twd",
+          "applies_to_rate": 3
+        }
+      ],
+      "payment_methods": [
+        "pxpay_plus"
+      ],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-07-01",
+      "valid_to": "2027-03-31",
+      "conditions": "全支付綁定JCB卡一般消費4%；全聯、超商、稅費不計；需電子帳單＋自扣",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/cashcardJCB.html",
+      "last_verified": "2026-11-27",
+      "needs_review": false,
+      "review_note": null,
+      "quota_limited": false,
+      "spend_threshold": null
+    },
+    {
       "id": "sinopac-daway-001",
       "card_id": "sinopac-daway",
       "scope": {
@@ -4581,6 +7819,118 @@
       "valid_to": "2026-12-31",
       "conditions": "LINE Pay綁卡；DAWAY GO加碼1.5%，每期上限300點",
       "source_url": "https://bank.sinopac.com/sinopacbt/personal/credit-card/introduction/bankcard/DAWAY.html",
+      "last_verified": "2026-11-27",
+      "needs_review": false,
+      "review_note": null,
+      "quota_limited": false,
+      "spend_threshold": null
+    },
+    {
+      "id": "sinopac-dawho-001",
+      "card_id": "sinopac-dawho",
+      "scope": {
+        "all_stores": true,
+        "store_ids": [],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 1,
+      "rate_tiers": [
+        {
+          "name": "大大",
+          "rate": 1
+        },
+        {
+          "name": "大戶",
+          "rate": 3.5
+        },
+        {
+          "name": "大戶Plus",
+          "rate": 5
+        }
+      ],
+      "tier_basis": "user_level",
+      "rank_eligible": true,
+      "caps": [],
+      "payment_methods": [],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-07-01",
+      "valid_to": "2026-12-31",
+      "conditions": "國內一般消費；加碼需DAWHO帳戶自扣+電子帳單；上限Plus1,000元/大戶400元每期；不含保費",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/DAWHO.html",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "3.5%／5%為基本1%加碼2.5%／4%，需先成為大戶／大戶Plus等級（見官網DAWHO分級制度）；加碼上限因等級而異無法逐級填入caps。",
+      "quota_limited": false,
+      "spend_threshold": null
+    },
+    {
+      "id": "sinopac-green-001",
+      "card_id": "sinopac-green",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "starbucks",
+          "louisa",
+          "kura-sushi",
+          "mos-burger",
+          "vieshow",
+          "uniqlo",
+          "hm",
+          "zara",
+          "gu",
+          "net",
+          "carrefour",
+          "wanjiafu",
+          "a-mart",
+          "elifemall",
+          "studio-a",
+          "taipei-mrt",
+          "tymetro",
+          "kmrt",
+          "tcmrt",
+          "ntmrt",
+          "irent",
+          "goshare",
+          "wemo",
+          "gogoro-network",
+          "gosmart",
+          "linego",
+          "tesla",
+          "tail",
+          "evoasis",
+          "evalue"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 5,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": true,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 300,
+          "period": "billing_cycle",
+          "unit": "twd",
+          "applies_to_rate": 4
+        }
+      ],
+      "payment_methods": [],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-07-01",
+      "valid_to": "2026-12-31",
+      "conditions": "精選綠色通路含基本1%；需電子帳單＋永豐帳戶自扣；加碼4%每期上限300元；帳單須顯示店名",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/cashcard.html",
       "last_verified": "2026-11-27",
       "needs_review": false,
       "review_note": null,
@@ -5046,6 +8396,301 @@
       "quota_limited": false
     },
     {
+      "id": "taishin-friday-001",
+      "card_id": "taishin-friday",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "cpc",
+          "nco-gas",
+          "friday-shopping"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 5,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": false,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 1500,
+          "period": "billing_cycle",
+          "unit": "points",
+          "applies_to_rate": 4.5
+        }
+      ],
+      "payment_methods": [],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-06-01",
+      "valid_to": "2027-07-31",
+      "conditions": "限週二、週五會員日；基本0.5%+加碼4.5%遠傳幣；需台新帳戶自扣；加碼每期上限1,500幣",
+      "source_url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg019/card001/",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "期間依結帳帳單認定；加油限中油直營與全國加油站；friDay購物依官網「遠傳生活」通路列於會員日精選。",
+      "quota_limited": false,
+      "spend_threshold": null
+    },
+    {
+      "id": "taishin-jkos-001",
+      "card_id": "taishin-jkos",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "thsr",
+          "uber",
+          "skm",
+          "fe21",
+          "bigcity",
+          "lalaport",
+          "mitsui-outlet",
+          "cosmed",
+          "simple-mart",
+          "uber-eats",
+          "foodpanda",
+          "vieshow",
+          "ambassador",
+          "showtime",
+          "klook",
+          "kkday",
+          "agoda"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 3.5,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": true,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 10000,
+          "period": "month",
+          "unit": "points",
+          "applies_to_rate": 2.5
+        }
+      ],
+      "payment_methods": [],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2027-06-30",
+      "conditions": "精選通路基本1%+加碼2.5%街口幣；加碼月上限1萬幣；百貨店中櫃不適用；訂房網限線上刷卡；須綁街口支付",
+      "source_url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg038/card001/",
+      "last_verified": "2026-11-27",
+      "needs_review": false,
+      "review_note": null,
+      "quota_limited": false,
+      "spend_threshold": null
+    },
+    {
+      "id": "taishin-jkos-002",
+      "card_id": "taishin-jkos",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "85c"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 3.5,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": true,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 10000,
+          "period": "month",
+          "unit": "points",
+          "applies_to_rate": 2.5
+        }
+      ],
+      "payment_methods": [
+        "jkopay"
+      ],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2027-06-30",
+      "conditions": "85度C限街口支付綁定消費享3.5%；實體卡刷卡僅2.5%（小額支付平台）；加碼月上限1萬幣",
+      "source_url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg038/card001/",
+      "last_verified": "2026-11-27",
+      "needs_review": false,
+      "review_note": null,
+      "quota_limited": false,
+      "spend_threshold": null
+    },
+    {
+      "id": "taishin-jkos-003",
+      "card_id": "taishin-jkos",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "7-eleven",
+          "familymart",
+          "hilife",
+          "ok-mart"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 1,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": true,
+      "caps": [],
+      "payment_methods": [
+        "jkopay"
+      ],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2027-06-30",
+      "conditions": "四大超商限街口支付綁定消費享一般消費1%街口幣，其餘交易形式不回饋",
+      "source_url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg038/card001/",
+      "last_verified": "2026-11-27",
+      "needs_review": false,
+      "review_note": null,
+      "quota_limited": false,
+      "spend_threshold": null
+    },
+    {
+      "id": "taishin-pxmart-001",
+      "card_id": "taishin-pxmart",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "pxmart"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 1.2,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": true,
+      "caps": [],
+      "payment_methods": [],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-07-01",
+      "valid_to": "2026-12-31",
+      "conditions": "全聯／大全聯店內基本0.8%+期間加碼0.4%；福利卡號須綁PX Pay；福利點10點=1元",
+      "source_url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg010/card001/",
+      "last_verified": "2026-11-27",
+      "needs_review": false,
+      "review_note": null,
+      "quota_limited": false,
+      "spend_threshold": null
+    },
+    {
+      "id": "taishin-pxmart-002",
+      "card_id": "taishin-pxmart",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "pxmart"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 7,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": true,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 1000,
+          "period": "month",
+          "unit": "points",
+          "applies_to_rate": 1.8
+        },
+        {
+          "kind": "reward",
+          "amount": 3000,
+          "period": "month",
+          "unit": "points",
+          "applies_to_rate": 4
+        }
+      ],
+      "payment_methods": [
+        "pxpay_plus"
+      ],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-07-01",
+      "valid_to": "2026-12-31",
+      "conditions": "綁全支付單筆滿1,000元：基本0.8+加碼0.4+週年1.8+全支付4%；各加碼月上限",
+      "source_url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg010/card001/",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "官網表格未明寫週年加碼1.8%是否也須綁全支付；7%=1.2+1.8+4；福利點10點=1元，上限以福利點計。",
+      "quota_limited": false,
+      "spend_threshold": {
+        "period": "per_txn",
+        "per_txn_amount": 1000,
+        "total_amount": null,
+        "min_count": 1
+      }
+    },
+    {
+      "id": "taishin-pxmart-003",
+      "card_id": "taishin-pxmart",
+      "scope": {
+        "all_stores": true,
+        "store_ids": [],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 1.5,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": false,
+      "caps": [],
+      "payment_methods": [
+        "pxpay_plus"
+      ],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-11-27",
+      "valid_to": null,
+      "conditions": "全支付店外消費（不含全聯／大全聯）；需設台新帳戶自扣，未設0.8%；每期福利點上限15,000點",
+      "source_url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg010/card001/",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "官網未列起始日（valid_from填查證日）且未載店外回饋期間；適用店家詳官網Q&A。",
+      "quota_limited": false,
+      "spend_threshold": null
+    },
+    {
       "id": "taishin-richart-001",
       "card_id": "taishin-richart",
       "scope": {
@@ -5061,7 +8706,19 @@
           "cosmed",
           "poya",
           "xingyi",
-          "dashu"
+          "dashu",
+          "bigmart",
+          "donki",
+          "lopia",
+          "linego",
+          "yoxi",
+          "bolt",
+          "evoasis",
+          "evalue",
+          "autopass",
+          "dingding",
+          "yuchuan",
+          "health-life"
         ],
         "category_ids": [],
         "exclude_store_ids": [],
@@ -5126,7 +8783,16 @@
           "uniqlo",
           "gu",
           "zara",
-          "net"
+          "net",
+          "kuangsan-sogo",
+          "nanfang",
+          "kyozo",
+          "syntrend",
+          "dream-mall",
+          "zhongyou",
+          "huatai-outlet",
+          "marais",
+          "skm-park-outlets"
         ],
         "category_ids": [],
         "exclude_store_ids": [],
@@ -5274,6 +8940,346 @@
       "spend_threshold": null
     },
     {
+      "id": "taishin-tkec-001",
+      "card_id": "taishin-tkec",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "tkec"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 1,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": true,
+      "caps": [],
+      "payment_methods": [],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-02-01",
+      "valid_to": "2027-01-31",
+      "conditions": "燦坤實體門市／線上購物：平日1%、週末2%無上限；K幣1:1；依結帳帳單計算",
+      "source_url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg023/card002/",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "官網辦法內文寫「2025/2/1~2027/1/31結帳帳單」、卡片特色寫「2026/2/1~2027/1/31」，以後者為準；平日1%為保證值，週末2%另列。",
+      "quota_limited": false,
+      "spend_threshold": null
+    },
+    {
+      "id": "taishin-tkec-002",
+      "card_id": "taishin-tkec",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "tkec"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 2,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": false,
+      "caps": [],
+      "payment_methods": [],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-02-01",
+      "valid_to": "2027-01-31",
+      "conditions": "燦坤實體門市／線上購物週六日2%無上限；K幣1:1",
+      "source_url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg023/card002/",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "限週末；起迄日同上，官網內文年份有出入。",
+      "quota_limited": false,
+      "spend_threshold": null
+    },
+    {
+      "id": "tcb-icash-001",
+      "card_id": "tcb-icash",
+      "scope": {
+        "store_ids": [],
+        "category_ids": [
+          "e-commerce"
+        ],
+        "exclude_store_ids": [],
+        "all_stores": false,
+        "exclude_category_ids": []
+      },
+      "rate": 3,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 150,
+          "period": "billing_cycle",
+          "unit": "twd",
+          "applies_to_rate": 2.7
+        }
+      ],
+      "payment_methods": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-11-27",
+      "valid_to": null,
+      "conditions": "網購3%；當期一般消費（不含網購）滿3,000元；加碼每期上限150元",
+      "source_url": "https://www.tcb-bank.com.tw/personal-banking/credit-card/intro/overview/icash",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "官網未列起始日與期間，valid_from 暫填查證日；3%＝國內原0.3%+加碼2.7%（海外1.5%+1.5%）；正附卡分開計算；以e-commerce類別近似官網「網路購物」",
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": false,
+      "channels": [
+        "online"
+      ],
+      "spend_threshold": {
+        "period": "billing_cycle",
+        "per_txn_amount": null,
+        "total_amount": 3000,
+        "min_count": 1
+      },
+      "quota_limited": false
+    },
+    {
+      "id": "tcb-ijoy-001",
+      "card_id": "tcb-ijoy",
+      "scope": {
+        "store_ids": [
+          "uber",
+          "uber-eats",
+          "foodpanda"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "all_stores": false,
+        "exclude_category_ids": []
+      },
+      "rate": 5,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 100,
+          "period": "month",
+          "unit": "twd",
+          "applies_to_rate": 4
+        }
+      ],
+      "payment_methods": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-11-27",
+      "valid_to": null,
+      "conditions": "叫車外送加碼4%（含基本1%）；當期消費滿2,999；每通路月上限100元",
+      "source_url": "https://portal.tcb-bank.com.tw:8443/Campaign/I_Joy_2023/index.html",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "官網未列此項加碼的起始日與期間，valid_from 暫填查證日；僅限國內消費；用行動支付付款不適用加碼；每卡每月四大通路合計上限300元",
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": false,
+      "channels": [],
+      "spend_threshold": {
+        "period": "billing_cycle",
+        "per_txn_amount": null,
+        "total_amount": 2999,
+        "min_count": 1
+      },
+      "quota_limited": false
+    },
+    {
+      "id": "tcb-ijoy-002",
+      "card_id": "tcb-ijoy",
+      "scope": {
+        "store_ids": [
+          "cpc"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "all_stores": false,
+        "exclude_category_ids": []
+      },
+      "rate": 5,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 100,
+          "period": "month",
+          "unit": "twd",
+          "applies_to_rate": 4
+        }
+      ],
+      "payment_methods": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-11-27",
+      "valid_to": null,
+      "conditions": "中油直營加油加碼4%（含基本1%）；當期消費滿2,999；月上限100元",
+      "source_url": "https://portal.tcb-bank.com.tw:8443/Campaign/I_Joy_2023/index.html",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "官網未列此項加碼的起始日與期間，valid_from 暫填查證日；僅限國內消費；用行動支付付款不適用加碼；每卡每月四大通路合計上限300元；限中油直營加油站",
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": false,
+      "channels": [],
+      "spend_threshold": {
+        "period": "billing_cycle",
+        "per_txn_amount": null,
+        "total_amount": 2999,
+        "min_count": 1
+      },
+      "quota_limited": false
+    },
+    {
+      "id": "tcb-kanahei-easycard-001",
+      "card_id": "tcb-kanahei-easycard",
+      "scope": {
+        "store_ids": [
+          "netflix",
+          "spotify",
+          "youtube-premium",
+          "kkbox",
+          "disney-plus"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "all_stores": false,
+        "exclude_category_ids": []
+      },
+      "rate": 11,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 100,
+          "period": "month",
+          "unit": "twd",
+          "applies_to_rate": 10
+        }
+      ],
+      "payment_methods": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-11-27",
+      "valid_to": null,
+      "conditions": "遊戲影音加碼10%（含基本1%）；當期一般消費滿2,999；每通路月上限100元",
+      "source_url": "https://www.tcb-bank.com.tw/personal-banking/credit-card/intro/overview/kanahei",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "官網未列三大通路加碼的起始日與期間，valid_from 暫填查證日；以請款名稱判斷，行動支付付款不適用；通路另含Nintendo、PlayStation未收錄；每卡每月三通路合計上限300元",
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": false,
+      "channels": [],
+      "spend_threshold": {
+        "period": "month",
+        "per_txn_amount": null,
+        "total_amount": 2999,
+        "min_count": 1
+      },
+      "quota_limited": false
+    },
+    {
+      "id": "tcb-kanahei-icash-001",
+      "card_id": "tcb-kanahei-icash",
+      "scope": {
+        "store_ids": [],
+        "category_ids": [
+          "e-commerce"
+        ],
+        "exclude_store_ids": [],
+        "all_stores": false,
+        "exclude_category_ids": []
+      },
+      "rate": 3,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 150,
+          "period": "billing_cycle",
+          "unit": "twd",
+          "applies_to_rate": 2
+        }
+      ],
+      "payment_methods": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-07-01",
+      "valid_to": "2026-12-31",
+      "conditions": "網購一般消費3%（含原1%、加碼2%）；無最低門檻；加碼每期上限150元",
+      "source_url": "https://www.tcb-bank.com.tw/personal-banking/credit-card/intro/overview/icash-kanahei",
+      "last_verified": "2026-11-27",
+      "needs_review": false,
+      "review_note": null,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": true,
+      "channels": [
+        "online"
+      ],
+      "spend_threshold": null,
+      "quota_limited": false
+    },
+    {
+      "id": "union-jihe-001",
+      "card_id": "union-jihe",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "daiso",
+          "uniqlo",
+          "gu",
+          "matsukiyo",
+          "sapporo-drug",
+          "tomods",
+          "nichiyaku"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 5,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": true,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 500,
+          "period": "month",
+          "unit": "twd",
+          "applies_to_rate": 4
+        }
+      ],
+      "payment_methods": [],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-07-01",
+      "valid_to": "2026-12-31",
+      "conditions": "國內指定日系名店：一般消費1%+加碼4%；加碼月上限500元；帳單須顯示店名",
+      "source_url": "https://card.ubot.com.tw/CardDetail/cardDetail202",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "官網另列新戶自扣加碼0.5%（核卡後三個月內上限300元）未納入；指定日系名店另含其他服飾與書店品牌，僅收錄資料庫內商店；部分門店（百貨店中店等）是否適用未載明。",
+      "quota_limited": false,
+      "spend_threshold": null
+    },
+    {
       "id": "union-lai-001",
       "card_id": "union-lai",
       "scope": {
@@ -5367,6 +9373,54 @@
         "total_amount": null,
         "min_count": 1
       }
+    },
+    {
+      "id": "union-linebank-001",
+      "card_id": "union-linebank",
+      "scope": {
+        "all_stores": false,
+        "store_ids": [
+          "momo-shop",
+          "pchome-24h",
+          "shopee",
+          "coupang",
+          "netflix",
+          "disney-plus",
+          "spotify",
+          "kkbox",
+          "catchplay"
+        ],
+        "category_ids": [],
+        "exclude_store_ids": [],
+        "exclude_category_ids": []
+      },
+      "rate": 4,
+      "rate_tiers": [],
+      "tier_basis": null,
+      "rank_eligible": true,
+      "caps": [
+        {
+          "kind": "reward",
+          "amount": 300,
+          "period": "month",
+          "unit": "twd",
+          "applies_to_rate": 3
+        }
+      ],
+      "payment_methods": [],
+      "channels": [],
+      "requires_registration": false,
+      "registration_url": null,
+      "requires_plan": null,
+      "valid_from": "2026-08-01",
+      "valid_to": "2027-07-31",
+      "conditions": "指定網購／影音／遊戲／購票：國內1%+加碼3%；加碼歸戶每月上限300元",
+      "source_url": "https://card.ubot.com.tw/CardDetail/cardDetail601",
+      "last_verified": "2026-11-27",
+      "needs_review": true,
+      "review_note": "官網期間寫115/8/1-116/7/31；指定項目另含LINE TV、Garena、MyCard、Blizzard、拓元、KKTIX等，僅收錄資料庫內已有的商店；淘寶屬海外交易，不收。",
+      "quota_limited": false,
+      "spend_threshold": null
     }
   ]
 }
